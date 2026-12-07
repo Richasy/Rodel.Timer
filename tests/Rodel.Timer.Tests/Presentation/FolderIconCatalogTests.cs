@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Folders;
 using Rodel.Timer.Presentation;
 
@@ -24,12 +26,27 @@ public sealed class FolderIconCatalogTests
         }
     }
 
+    /// <summary>Changing the selected icon must preserve catalog key order and only change the two affected cells.</summary>
     [TestMethod]
-    public void Resolve_ReturnsTheMappedSymbol()
+    public void Choices_SelectionChangePreservesKeysAndFlipsOnlyTwoCells()
     {
-        foreach (FolderIconOption option in FolderIconCatalog.All)
+        IReadOnlyList<IconChoice> before = FolderIconCatalog.Choices(TimerFolderIcon.Folder);
+        IReadOnlyList<IconChoice> after = FolderIconCatalog.Choices(TimerFolderIcon.Book);
+
+        CollectionAssert.AreEqual(
+            before.Select(static c => c.Icon).ToArray(),
+            after.Select(static c => c.Icon).ToArray());
+
+        int changed = 0;
+        for (int i = 0; i < before.Count; i++)
         {
-            Assert.AreEqual(option.Symbol, FolderIconCatalog.Resolve(option.Icon));
+            if (before[i] != after[i])
+            {
+                changed++;
+            }
         }
+
+        Assert.AreEqual(2, changed);
+        Assert.AreEqual(TimerFolderIcon.Book, after.Single(static c => c.IsSelected).Icon);
     }
 }

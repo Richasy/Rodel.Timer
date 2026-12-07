@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using System.Runtime.InteropServices;
 
 using Rodel.Timer.Core.Migration;

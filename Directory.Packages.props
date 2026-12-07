@@ -5,13 +5,14 @@
 
   <ItemGroup>
     <PackageVersion Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
-    <PackageVersion Include="MSTest" Version="4.0.2" />
+    <PackageVersion Include="MSTest" Version="4.5.1" />
+    <PackageVersion Include="Roslynator.Analyzers" Version="5.0.1" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageVersion Include="Sprout" Version="0.1.0-rodel.105.1.g5af5aae144af" />
-    <PackageVersion Include="Sprout.Backend.D2D" Version="0.1.0-rodel.105.1.g5af5aae144af" />
-    <PackageVersion Include="Sprout.FluentIcon" Version="0.1.0-rodel.105.1.g5af5aae144af" />
-    <PackageVersion Include="Sprout.Packaging" Version="0.1.0-rodel.105.1.g5af5aae144af" />
+    <PackageVersion Include="Sprout" Version="0.1.0-rodel.145.1.g89a2dfe093b8" />
+    <PackageVersion Include="Sprout.Backend.D2D" Version="0.1.0-rodel.145.1.g89a2dfe093b8" />
+    <PackageVersion Include="Sprout.FluentIcon" Version="0.1.0-rodel.145.1.g89a2dfe093b8" />
+    <PackageVersion Include="Sprout.Packaging" Version="0.1.0-rodel.145.1.g89a2dfe093b8" />
   </ItemGroup>
 </Project>

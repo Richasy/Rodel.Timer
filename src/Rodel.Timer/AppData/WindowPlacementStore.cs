@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Presentation;
 
 using Sprout;

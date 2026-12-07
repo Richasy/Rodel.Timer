@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve"><value>作業タイマー</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Windows 向けのシンプルなカウントアップ タイマー</value></data>
+  <data name="PreparingData" xml:space="preserve"><value>タイマー データを準備しています…</value></data>
+  <data name="DataLoadErrorTitle" xml:space="preserve"><value>作業タイマーのデータを読み込めませんでした</value></data>
+  <data name="Folders" xml:space="preserve"><value>フォルダー</value></data>
+  <data name="FoldersHelp" xml:space="preserve"><value>タイマー フォルダーを開きます</value></data>
+  <data name="FoldersFlyoutSubtitle" xml:space="preserve"><value>このセッションの保存先を選択します</value></data>
+  <data name="History" xml:space="preserve"><value>履歴</value></data>
+  <data name="HistoryHelp" xml:space="preserve"><value>現在のフォルダーのタイマー履歴を開きます</value></data>
+  <data name="HistoryFlyoutSubtitle" xml:space="preserve"><value>{0} · {1} 件のセッション</value></data>
+  <data name="HistoryFlyoutSubtitleOne" xml:space="preserve"><value>{0} · {1} 件のセッション</value></data>
+  <data name="Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="SettingsHelp" xml:space="preserve"><value>テーマ、背景、フォント、言語、1 日の目標</value></data>
+  <data name="SessionTitle" xml:space="preserve"><value>セッション タイトル</value></data>
+  <data name="SessionTitlePlaceholder" xml:space="preserve"><value>何に取り組んでいますか？</value></data>
+  <data name="SessionTitleHelp" xml:space="preserve"><value>このタイマー セッションと一緒に保存されるタイトル</value></data>
+  <data name="UntitledSession" xml:space="preserve"><value>無題</value></data>
+  <data name="StartTimer" xml:space="preserve"><value>タイマーを開始</value></data>
+  <data name="StartTimerHelp" xml:space="preserve"><value>現在のセッションの計測を開始します</value></data>
+  <data name="StopTimer" xml:space="preserve"><value>タイマーを停止</value></data>
+  <data name="StopTimerHelp" xml:space="preserve"><value>計測を停止し、完了したセッションを履歴に追加します</value></data>
+  <data name="TimerReady" xml:space="preserve"><value>準備完了</value></data>
+  <data name="TimerRunning" xml:space="preserve"><value>計測中</value></data>
+  <data name="TimerStartedAnnouncement" xml:space="preserve"><value>タイマーを開始しました。</value></data>
+  <data name="TimerStoppedAnnouncement" xml:space="preserve"><value>{0} でタイマーを停止しました。</value></data>
+  <data name="HistoryAddedAnnouncement" xml:space="preserve"><value>セッションを履歴に追加しました。</value></data>
+  <data name="CurrentFolder" xml:space="preserve"><value>現在のフォルダー</value></data>
+  <data name="Today" xml:space="preserve"><value>今日</value></data>
+  <data name="DailyTarget" xml:space="preserve"><value>1 日の目標</value></data>
+  <data name="TodayTotal" xml:space="preserve"><value>今日の合計</value></data>
+  <data name="TodaysFocus" xml:space="preserve"><value>今日の集中時間</value></data>
+  <data name="MinutesUnit" xml:space="preserve"><value>分</value></data>
+  <data name="CompactOverlay" xml:space="preserve"><value>コンパクト オーバーレイ</value></data>
+  <data name="ExitCompactOverlay" xml:space="preserve"><value>コンパクト オーバーレイを終了</value></data>
+  <data name="CompactOverlayHelp" xml:space="preserve"><value>常に手前に表示される小さなウィンドウに必要なタイマー操作のみを表示します</value></data>
+  <data name="PinWindow" xml:space="preserve"><value>ウィンドウをピン留め</value></data>
+  <data name="PinWindowHelp" xml:space="preserve"><value>サイズ変更を維持したまま、タイマー ウィンドウを常に他のウィンドウの手前に表示します</value></data>
+  <data name="UnpinWindow" xml:space="preserve"><value>ピン留めを解除</value></data>
+  <data name="UnpinWindowHelp" xml:space="preserve"><value>最前面表示を解除し、コンパクト オーバーレイと最大化を復元します</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>フォルダーを追加</value></data>
+  <data name="AddFolderHelp" xml:space="preserve"><value>タイマー セッションを整理するためのフォルダーを作成します</value></data>
+  <data name="EditFolder" xml:space="preserve"><value>フォルダーを編集</value></data>
+  <data name="EditHistory" xml:space="preserve"><value>編集</value></data>
+  <data name="HistoryDetails" xml:space="preserve"><value>セッションの詳細</value></data>
+  <data name="RecordedAt" xml:space="preserve"><value>記録日時</value></data>
+  <data name="Comment" xml:space="preserve"><value>メモ</value></data>
+  <data name="CommentPlaceholder" xml:space="preserve"><value>メモを追加（任意）</value></data>
+  <data name="DeleteFolder" xml:space="preserve"><value>フォルダーを削除</value></data>
+  <data name="FolderName" xml:space="preserve"><value>フォルダー名</value></data>
+  <data name="FolderNamePlaceholder" xml:space="preserve"><value>フォルダーの名前を入力</value></data>
+  <data name="ChooseIcon" xml:space="preserve"><value>アイコンを選択</value></data>
+  <data name="DefaultFolder" xml:space="preserve"><value>既定</value></data>
+  <data name="DeleteFolderTitle" xml:space="preserve"><value>フォルダーを削除しますか？</value></data>
+  <data name="DeleteFolderMessage" xml:space="preserve"><value>このフォルダー内のすべてのタイマー履歴も削除されます。この操作は元に戻せません。</value></data>
+  <data name="LastFolderError" xml:space="preserve"><value>少なくとも 1 つのタイマー フォルダーが必要です。</value></data>
+  <data name="FolderAddedAnnouncement" xml:space="preserve"><value>フォルダーを追加しました。</value></data>
+  <data name="FolderUpdatedAnnouncement" xml:space="preserve"><value>フォルダーを更新しました。</value></data>
+  <data name="FolderDeletedAnnouncement" xml:space="preserve"><value>フォルダーを削除しました。</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>このフォルダーにはまだセッションがありません。</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>セッションを移動</value></data>
+  <data name="MoveToFolder" xml:space="preserve"><value>フォルダーへ移動</value></data>
+  <data name="DeleteHistory" xml:space="preserve"><value>セッションを削除</value></data>
+  <data name="DeleteHistoryTitle" xml:space="preserve"><value>このセッションを削除しますか？</value></data>
+  <data name="DeleteHistoryMessage" xml:space="preserve"><value>このタイマー履歴は完全に削除されます。</value></data>
+  <data name="HistoryMovedAnnouncement" xml:space="preserve"><value>セッションを移動しました。</value></data>
+  <data name="HistoryUpdatedAnnouncement" xml:space="preserve"><value>セッションを更新しました。</value></data>
+  <data name="HistoryDeletedAnnouncement" xml:space="preserve"><value>セッションを削除しました。</value></data>
+  <data name="Duration" xml:space="preserve"><value>所要時間</value></data>
+  <data name="Created" xml:space="preserve"><value>作成日時</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>{0} のその他の操作</value></data>
+  <data name="FolderRowHelp" xml:space="preserve"><value>このフォルダーを選択します。編集や削除はコンテキスト メニューから行えます</value></data>
+  <data name="HistoryRowHelp" xml:space="preserve"><value>移動や削除はコンテキスト メニューから行えます</value></data>
+  <data name="Theme" xml:space="preserve"><value>テーマ</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>システム設定を使用</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>ライト</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>ダーク</value></data>
+  <data name="Appearance" xml:space="preserve"><value>外観</value></data>
+  <data name="Focus" xml:space="preserve"><value>集中</value></data>
+  <data name="Regional" xml:space="preserve"><value>地域</value></data>
+  <data name="About" xml:space="preserve"><value>アプリ情報</value></data>
+  <data name="WindowBackground" xml:space="preserve"><value>ウィンドウの背景</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>ウィンドウの背景素材を選択します。利用できない効果では不透明なテーマ背景が使用されます</value></data>
+  <data name="BackgroundMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundStatusMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundStatusAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundStatusAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusActive" xml:space="preserve"><value>有効</value></data>
+  <data name="BackgroundStatusFallback" xml:space="preserve"><value>フォールバック</value></data>
+  <data name="Font" xml:space="preserve"><value>フォント</value></data>
+  <data name="Language" xml:space="preserve"><value>言語</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>システムに従う</value></data>
+  <data name="DailyTargetMinutes" xml:space="preserve"><value>1 日の目標（分）</value></data>
+  <data name="OpenSourceHelp" xml:space="preserve"><value>GitHub で Rodel Timer のソース コードを開きます</value></data>
+  <data name="ThemeDescription" xml:space="preserve"><value>アプリの外観を選択します</value></data>
+  <data name="LanguageDescription" xml:space="preserve"><value>表示言語を設定します</value></data>
+  <data name="FontDescription" xml:space="preserve"><value>アプリ全体で使用するフォントを選択します</value></data>
+  <data name="DailyTargetDescription" xml:space="preserve"><value>1 日の集中目標を分単位で設定します</value></data>
+  <data name="Layout" xml:space="preserve"><value>レイアウト</value></data>
+  <data name="LayoutDescription" xml:space="preserve"><value>フォルダーと履歴の一覧を開く場所を選択します</value></data>
+  <data name="LayoutFlyout" xml:space="preserve"><value>タイトル バーのフライアウト</value></data>
+  <data name="LayoutSidePanel" xml:space="preserve"><value>フッターのサイド パネル</value></data>
+  <data name="ClockAnimation" xml:space="preserve"><value>数字のロール表示</value></data>
+  <data name="ClockAnimationDescription" xml:space="preserve"><value>時間が変わるときに数字をロールします。オフにすると静止表示になります</value></data>
+  <data name="OpenOnGitHub" xml:space="preserve"><value>GitHub で開く</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>新機能</value></data>
+  <data name="WhatsNewBody" xml:space="preserve"><value>パフォーマンスが向上しました。</value></data>
+  <data name="Save" xml:space="preserve"><value>保存</value></data>
+  <data name="Cancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="Delete" xml:space="preserve"><value>削除</value></data>
+  <data name="Done" xml:space="preserve"><value>完了</value></data>
+  <data name="Retry" xml:space="preserve"><value>再試行</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>変更を保存できませんでした。</value></data>
+  <data name="MigrationWarnings" xml:space="preserve"><value>{0} 件の移行に関する警告を確認する必要があります。</value></data>
+  <data name="MigrationWarningsTitle" xml:space="preserve"><value>移行に関する警告</value></data>
+  <data name="HistoryItemAccessibleDescription" xml:space="preserve"><value>{0}、所要時間 {1}、記録日時 {2}</value></data>
+  <data name="SelectedIconStatus" xml:space="preserve"><value>選択中のアイコン</value></data>
+  <data name="FolderIconActivity" xml:space="preserve"><value>アクティビティ</value></data>
+  <data name="FolderIconAirplay" xml:space="preserve"><value>AirPlay</value></data>
+  <data name="FolderIconAlertTriangle" xml:space="preserve"><value>警告</value></data>
+  <data name="FolderIconAnchor" xml:space="preserve"><value>アンカー</value></data>
+  <data name="FolderIconAperture" xml:space="preserve"><value>絞り</value></data>
+  <data name="FolderIconArchive" xml:space="preserve"><value>アーカイブ</value></data>
+  <data name="FolderIconAward" xml:space="preserve"><value>アワード</value></data>
+  <data name="FolderIconBarChart" xml:space="preserve"><value>縦棒グラフ</value></data>
+  <data name="FolderIconBarChart2" xml:space="preserve"><value>横棒グラフ</value></data>
+  <data name="FolderIconBattery" xml:space="preserve"><value>バッテリー</value></data>
+  <data name="FolderIconBluetooth" xml:space="preserve"><value>Bluetooth</value></data>
+  <data name="FolderIconBook" xml:space="preserve"><value>本</value></data>
+  <data name="FolderIconBookmark" xml:space="preserve"><value>ブックマーク</value></data>
+  <data name="FolderIconBox" xml:space="preserve"><value>ボックス</value></data>
+  <data name="FolderIconBriefcase" xml:space="preserve"><value>ブリーフケース</value></data>
+  <data name="FolderIconCalendar" xml:space="preserve"><value>カレンダー</value></data>
+  <data name="FolderIconCamera" xml:space="preserve"><value>カメラ</value></data>
+  <data name="FolderIconCast" xml:space="preserve"><value>キャスト</value></data>
+  <data name="FolderIconChrome" xml:space="preserve"><value>ブラウザー</value></data>
+  <data name="FolderIconClipboard" xml:space="preserve"><value>クリップボード</value></data>
+  <data name="FolderIconClock" xml:space="preserve"><value>時計</value></data>
+  <data name="FolderIconCloud" xml:space="preserve"><value>クラウド</value></data>
+  <data name="FolderIconCode" xml:space="preserve"><value>コード</value></data>
+  <data name="FolderIconCoffee" xml:space="preserve"><value>コーヒー</value></data>
+  <data name="FolderIconCpu" xml:space="preserve"><value>プロセッサー</value></data>
+  <data name="FolderIconCreditCard" xml:space="preserve"><value>クレジット カード</value></data>
+  <data name="FolderIconDisc" xml:space="preserve"><value>ディスク</value></data>
+  <data name="FolderIconEdit" xml:space="preserve"><value>編集</value></data>
+  <data name="FolderIconEye" xml:space="preserve"><value>目</value></data>
+  <data name="FolderIconFacebook" xml:space="preserve"><value>コミュニティ</value></data>
+  <data name="FolderIconFeather" xml:space="preserve"><value>羽根</value></data>
+  <data name="FolderIconFigma" xml:space="preserve"><value>デザイン</value></data>
+  <data name="FolderIconFile" xml:space="preserve"><value>ファイル</value></data>
+  <data name="FolderIconFolder" xml:space="preserve"><value>フォルダー</value></data>
+  <data name="FolderIconFramer" xml:space="preserve"><value>フレーム</value></data>
+  <data name="FolderIconGift" xml:space="preserve"><value>ギフト</value></data>
+  <data name="FolderIconHome" xml:space="preserve"><value>ホーム</value></data>
+  <data name="FolderIconImage" xml:space="preserve"><value>画像</value></data>
+  <data name="FolderIconInbox" xml:space="preserve"><value>受信トレイ</value></data>
+  <data name="FolderIconInfo" xml:space="preserve"><value>情報</value></data>
+</root>

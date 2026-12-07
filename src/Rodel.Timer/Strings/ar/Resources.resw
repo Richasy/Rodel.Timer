@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve"><value>مؤقت العمل</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>مؤقت تصاعدي للتركيز على Windows</value></data>
+  <data name="PreparingData" xml:space="preserve"><value>جارٍ تجهيز بيانات المؤقت…</value></data>
+  <data name="DataLoadErrorTitle" xml:space="preserve"><value>تعذّر على مؤقت العمل تحميل بياناته</value></data>
+  <data name="Folders" xml:space="preserve"><value>المجلدات</value></data>
+  <data name="FoldersHelp" xml:space="preserve"><value>فتح مجلدات المؤقت</value></data>
+  <data name="FoldersFlyoutSubtitle" xml:space="preserve"><value>اختر المجلد الذي تنتمي إليه هذه الجلسة</value></data>
+  <data name="History" xml:space="preserve"><value>السجل</value></data>
+  <data name="HistoryHelp" xml:space="preserve"><value>فتح سجل المؤقت للمجلد الحالي</value></data>
+  <data name="HistoryFlyoutSubtitle" xml:space="preserve"><value>{0} · جلسات: {1}</value></data>
+  <data name="HistoryFlyoutSubtitleOne" xml:space="preserve"><value>{0} · جلسة: {1}</value></data>
+  <data name="Settings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="SettingsHelp" xml:space="preserve"><value>السمة، والخلفية، والخط، واللغة، والهدف اليومي</value></data>
+  <data name="SessionTitle" xml:space="preserve"><value>عنوان الجلسة</value></data>
+  <data name="SessionTitlePlaceholder" xml:space="preserve"><value>ما الذي تعمل عليه؟</value></data>
+  <data name="SessionTitleHelp" xml:space="preserve"><value>العنوان الذي يُحفظ مع جلسة المؤقت هذه</value></data>
+  <data name="UntitledSession" xml:space="preserve"><value>بلا عنوان</value></data>
+  <data name="StartTimer" xml:space="preserve"><value>بدء المؤقت</value></data>
+  <data name="StartTimerHelp" xml:space="preserve"><value>بدء حساب الوقت للجلسة الحالية</value></data>
+  <data name="StopTimer" xml:space="preserve"><value>إيقاف المؤقت</value></data>
+  <data name="StopTimerHelp" xml:space="preserve"><value>إيقاف المؤقت وإضافة الجلسة المكتملة إلى السجل</value></data>
+  <data name="TimerReady" xml:space="preserve"><value>جاهز</value></data>
+  <data name="TimerRunning" xml:space="preserve"><value>قيد التشغيل</value></data>
+  <data name="TimerStartedAnnouncement" xml:space="preserve"><value>بدأ المؤقت.</value></data>
+  <data name="TimerStoppedAnnouncement" xml:space="preserve"><value>توقف المؤقت عند {0}.</value></data>
+  <data name="HistoryAddedAnnouncement" xml:space="preserve"><value>تمت إضافة الجلسة إلى السجل.</value></data>
+  <data name="CurrentFolder" xml:space="preserve"><value>المجلد الحالي</value></data>
+  <data name="Today" xml:space="preserve"><value>اليوم</value></data>
+  <data name="DailyTarget" xml:space="preserve"><value>الهدف اليومي</value></data>
+  <data name="TodayTotal" xml:space="preserve"><value>إجمالي اليوم</value></data>
+  <data name="TodaysFocus" xml:space="preserve"><value>تركيز اليوم</value></data>
+  <data name="MinutesUnit" xml:space="preserve"><value>دقيقة</value></data>
+  <data name="CompactOverlay" xml:space="preserve"><value>العرض المصغّر</value></data>
+  <data name="ExitCompactOverlay" xml:space="preserve"><value>إنهاء العرض المصغّر</value></data>
+  <data name="CompactOverlayHelp" xml:space="preserve"><value>عرض عناصر التحكم الأساسية للمؤقت فقط في نافذة صغيرة تبقى في المقدمة</value></data>
+  <data name="PinWindow" xml:space="preserve"><value>تثبيت النافذة</value></data>
+  <data name="PinWindowHelp" xml:space="preserve"><value>إبقاء نافذة المؤقت الكاملة فوق النوافذ الأخرى مع إمكانية تغيير حجمها</value></data>
+  <data name="UnpinWindow" xml:space="preserve"><value>إلغاء تثبيت النافذة</value></data>
+  <data name="UnpinWindowHelp" xml:space="preserve"><value>إيقاف إبقاء النافذة في المقدمة واستعادة العرض المصغّر والتكبير</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>إضافة مجلد</value></data>
+  <data name="AddFolderHelp" xml:space="preserve"><value>إنشاء مجلد لتنظيم جلسات المؤقت</value></data>
+  <data name="EditFolder" xml:space="preserve"><value>تعديل المجلد</value></data>
+  <data name="EditHistory" xml:space="preserve"><value>تعديل</value></data>
+  <data name="HistoryDetails" xml:space="preserve"><value>تفاصيل الجلسة</value></data>
+  <data name="RecordedAt" xml:space="preserve"><value>وقت التسجيل</value></data>
+  <data name="Comment" xml:space="preserve"><value>ملاحظة</value></data>
+  <data name="CommentPlaceholder" xml:space="preserve"><value>أضف ملاحظة (اختياري)</value></data>
+  <data name="DeleteFolder" xml:space="preserve"><value>حذف المجلد</value></data>
+  <data name="FolderName" xml:space="preserve"><value>اسم المجلد</value></data>
+  <data name="FolderNamePlaceholder" xml:space="preserve"><value>أدخل اسم المجلد</value></data>
+  <data name="ChooseIcon" xml:space="preserve"><value>اختر أيقونة</value></data>
+  <data name="DefaultFolder" xml:space="preserve"><value>افتراضي</value></data>
+  <data name="DeleteFolderTitle" xml:space="preserve"><value>هل تريد حذف المجلد؟</value></data>
+  <data name="DeleteFolderMessage" xml:space="preserve"><value>سيتم أيضًا حذف جميع سجلات المؤقت في هذا المجلد. لا يمكن التراجع عن هذا الإجراء.</value></data>
+  <data name="LastFolderError" xml:space="preserve"><value>يلزم وجود مجلد مؤقت واحد على الأقل.</value></data>
+  <data name="FolderAddedAnnouncement" xml:space="preserve"><value>تمت إضافة المجلد.</value></data>
+  <data name="FolderUpdatedAnnouncement" xml:space="preserve"><value>تم تحديث المجلد.</value></data>
+  <data name="FolderDeletedAnnouncement" xml:space="preserve"><value>تم حذف المجلد.</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>لا توجد جلسات في هذا المجلد بعد.</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>نقل الجلسة</value></data>
+  <data name="MoveToFolder" xml:space="preserve"><value>نقل إلى مجلد</value></data>
+  <data name="DeleteHistory" xml:space="preserve"><value>حذف الجلسة</value></data>
+  <data name="DeleteHistoryTitle" xml:space="preserve"><value>هل تريد حذف هذه الجلسة؟</value></data>
+  <data name="DeleteHistoryMessage" xml:space="preserve"><value>سيتم حذف سجل المؤقت هذا نهائيًا.</value></data>
+  <data name="HistoryMovedAnnouncement" xml:space="preserve"><value>تم نقل الجلسة.</value></data>
+  <data name="HistoryUpdatedAnnouncement" xml:space="preserve"><value>تم تحديث الجلسة.</value></data>
+  <data name="HistoryDeletedAnnouncement" xml:space="preserve"><value>تم حذف الجلسة.</value></data>
+  <data name="Duration" xml:space="preserve"><value>المدة</value></data>
+  <data name="Created" xml:space="preserve"><value>تاريخ الإنشاء</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>المزيد من الإجراءات لـ {0}</value></data>
+  <data name="FolderRowHelp" xml:space="preserve"><value>حدد هذا المجلد؛ افتح قائمة السياق للتعديل أو الحذف</value></data>
+  <data name="HistoryRowHelp" xml:space="preserve"><value>افتح قائمة السياق للنقل أو الحذف</value></data>
+  <data name="Theme" xml:space="preserve"><value>السمة</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>استخدام إعداد النظام</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>فاتح</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>داكن</value></data>
+  <data name="Appearance" xml:space="preserve"><value>المظهر</value></data>
+  <data name="Focus" xml:space="preserve"><value>التركيز</value></data>
+  <data name="Regional" xml:space="preserve"><value>المنطقة</value></data>
+  <data name="About" xml:space="preserve"><value>حول</value></data>
+  <data name="WindowBackground" xml:space="preserve"><value>خلفية النافذة</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>اختر مادة خلفية النافذة؛ تستخدم التأثيرات غير المتاحة سطح سمة معتمًا</value></data>
+  <data name="BackgroundMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundStatusMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundStatusAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundStatusAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusActive" xml:space="preserve"><value>نشط</value></data>
+  <data name="BackgroundStatusFallback" xml:space="preserve"><value>احتياطي</value></data>
+  <data name="Font" xml:space="preserve"><value>الخط</value></data>
+  <data name="Language" xml:space="preserve"><value>اللغة</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>اتباع النظام</value></data>
+  <data name="DailyTargetMinutes" xml:space="preserve"><value>الهدف اليومي بالدقائق</value></data>
+  <data name="OpenSourceHelp" xml:space="preserve"><value>فتح الشيفرة المصدرية لتطبيق Rodel Timer على GitHub</value></data>
+  <data name="ThemeDescription" xml:space="preserve"><value>اختر مظهر التطبيق</value></data>
+  <data name="LanguageDescription" xml:space="preserve"><value>تعيين لغة العرض</value></data>
+  <data name="FontDescription" xml:space="preserve"><value>اختر الخط المستخدم في التطبيق</value></data>
+  <data name="DailyTargetDescription" xml:space="preserve"><value>هدف التركيز اليومي بالدقائق</value></data>
+  <data name="Layout" xml:space="preserve"><value>التخطيط</value></data>
+  <data name="LayoutDescription" xml:space="preserve"><value>اختر مكان فتح قائمتي المجلدات والسجل</value></data>
+  <data name="LayoutFlyout" xml:space="preserve"><value>قوائم شريط العنوان</value></data>
+  <data name="LayoutSidePanel" xml:space="preserve"><value>ألواح الشريط السفلي</value></data>
+  <data name="ClockAnimation" xml:space="preserve"><value>تمرير الأرقام</value></data>
+  <data name="ClockAnimationDescription" xml:space="preserve"><value>تمرير الأرقام عند تغيّر الوقت؛ أوقفه للحصول على ساعة ثابتة</value></data>
+  <data name="OpenOnGitHub" xml:space="preserve"><value>فتح على GitHub</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>ما الجديد</value></data>
+  <data name="WhatsNewBody" xml:space="preserve"><value>تحسينات في الأداء.</value></data>
+  <data name="Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Delete" xml:space="preserve"><value>حذف</value></data>
+  <data name="Done" xml:space="preserve"><value>تم</value></data>
+  <data name="Retry" xml:space="preserve"><value>إعادة المحاولة</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>تعذّر حفظ التغييرات.</value></data>
+  <data name="MigrationWarnings" xml:space="preserve"><value>تحذيرات الترحيل التي تتطلب المراجعة: {0}.</value></data>
+  <data name="MigrationWarningsTitle" xml:space="preserve"><value>تحذيرات الترحيل</value></data>
+  <data name="HistoryItemAccessibleDescription" xml:space="preserve"><value>{0}، المدة {1}، سُجّلت في {2}</value></data>
+  <data name="SelectedIconStatus" xml:space="preserve"><value>الأيقونة المحددة</value></data>
+  <data name="FolderIconActivity" xml:space="preserve"><value>نشاط</value></data>
+  <data name="FolderIconAirplay" xml:space="preserve"><value>AirPlay</value></data>
+  <data name="FolderIconAlertTriangle" xml:space="preserve"><value>تنبيه</value></data>
+  <data name="FolderIconAnchor" xml:space="preserve"><value>مرساة</value></data>
+  <data name="FolderIconAperture" xml:space="preserve"><value>فتحة العدسة</value></data>
+  <data name="FolderIconArchive" xml:space="preserve"><value>أرشيف</value></data>
+  <data name="FolderIconAward" xml:space="preserve"><value>جائزة</value></data>
+  <data name="FolderIconBarChart" xml:space="preserve"><value>مخطط أعمدة</value></data>
+  <data name="FolderIconBarChart2" xml:space="preserve"><value>مخطط أعمدة (أفقي)</value></data>
+  <data name="FolderIconBattery" xml:space="preserve"><value>بطارية</value></data>
+  <data name="FolderIconBluetooth" xml:space="preserve"><value>Bluetooth</value></data>
+  <data name="FolderIconBook" xml:space="preserve"><value>كتاب</value></data>
+  <data name="FolderIconBookmark" xml:space="preserve"><value>إشارة مرجعية</value></data>
+  <data name="FolderIconBox" xml:space="preserve"><value>صندوق</value></data>
+  <data name="FolderIconBriefcase" xml:space="preserve"><value>حقيبة عمل</value></data>
+  <data name="FolderIconCalendar" xml:space="preserve"><value>تقويم</value></data>
+  <data name="FolderIconCamera" xml:space="preserve"><value>كاميرا</value></data>
+  <data name="FolderIconCast" xml:space="preserve"><value>بث</value></data>
+  <data name="FolderIconChrome" xml:space="preserve"><value>متصفح</value></data>
+  <data name="FolderIconClipboard" xml:space="preserve"><value>الحافظة</value></data>
+  <data name="FolderIconClock" xml:space="preserve"><value>ساعة</value></data>
+  <data name="FolderIconCloud" xml:space="preserve"><value>سحابة</value></data>
+  <data name="FolderIconCode" xml:space="preserve"><value>شيفرة</value></data>
+  <data name="FolderIconCoffee" xml:space="preserve"><value>قهوة</value></data>
+  <data name="FolderIconCpu" xml:space="preserve"><value>معالج</value></data>
+  <data name="FolderIconCreditCard" xml:space="preserve"><value>بطاقة ائتمان</value></data>
+  <data name="FolderIconDisc" xml:space="preserve"><value>قرص</value></data>
+  <data name="FolderIconEdit" xml:space="preserve"><value>تعديل</value></data>
+  <data name="FolderIconEye" xml:space="preserve"><value>عين</value></data>
+  <data name="FolderIconFacebook" xml:space="preserve"><value>مجتمع</value></data>
+  <data name="FolderIconFeather" xml:space="preserve"><value>ريشة</value></data>
+  <data name="FolderIconFigma" xml:space="preserve"><value>تصميم</value></data>
+  <data name="FolderIconFile" xml:space="preserve"><value>ملف</value></data>
+  <data name="FolderIconFolder" xml:space="preserve"><value>مجلد</value></data>
+  <data name="FolderIconFramer" xml:space="preserve"><value>إطار</value></data>
+  <data name="FolderIconGift" xml:space="preserve"><value>هدية</value></data>
+  <data name="FolderIconHome" xml:space="preserve"><value>الرئيسية</value></data>
+  <data name="FolderIconImage" xml:space="preserve"><value>صورة</value></data>
+  <data name="FolderIconInbox" xml:space="preserve"><value>صندوق الوارد</value></data>
+  <data name="FolderIconInfo" xml:space="preserve"><value>معلومات</value></data>
+</root>

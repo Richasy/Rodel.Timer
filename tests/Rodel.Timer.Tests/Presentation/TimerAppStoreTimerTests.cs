@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.History;
 using Rodel.Timer.Tests.TestSupport;
 

@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Workspace;
 
 namespace Rodel.Timer.Core.Bootstrap;

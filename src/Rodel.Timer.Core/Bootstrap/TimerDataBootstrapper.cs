@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Folders;
 using Rodel.Timer.Core.Migration;
 using Rodel.Timer.Core.Persistence;

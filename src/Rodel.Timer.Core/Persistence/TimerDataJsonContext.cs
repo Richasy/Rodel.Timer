@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using System.Text.Json.Serialization;
 
 namespace Rodel.Timer.Core.Persistence;

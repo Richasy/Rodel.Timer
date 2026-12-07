@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using System.Collections.ObjectModel;
 
 using Rodel.Timer.Core.Folders;

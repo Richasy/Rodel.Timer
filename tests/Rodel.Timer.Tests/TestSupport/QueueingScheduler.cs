@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Sprout.Reactive;
 
 namespace Rodel.Timer.Tests.TestSupport;

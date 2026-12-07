@@ -1,5 +1,7 @@
-using Rodel.Timer.Core.Tests.TestSupport;
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Timing;
+using Rodel.Timer.Tests.TestSupport;
 
 namespace Rodel.Timer.Core.Tests.Timing;
 

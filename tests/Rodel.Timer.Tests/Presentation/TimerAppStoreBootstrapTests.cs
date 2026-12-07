@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Bootstrap;
 using Rodel.Timer.Core.Workspace;
 using Rodel.Timer.Tests.TestSupport;
@@ -184,5 +186,23 @@ public sealed class TimerAppStoreBootstrapTests
 
         harness.LoadToReady();
         Assert.IsTrue(harness.Store.Bootstrap.IsSuccess);
+    }
+
+    [TestMethod]
+    public void Dispose_DropsALateBootstrapCommit()
+    {
+        using var harness = new TimerStoreHarness();
+        harness.BeginLoad();
+        harness.Scheduler.DrainOnce();
+
+        // The load resolves and posts its terminal (success) commit, but it is still queued (not drained).
+        harness.CompleteLoad();
+        Assert.IsGreaterThan(0, harness.Scheduler.PendingPostCount);
+
+        // Disposing cancels the lifetime before the queued commit runs; the commit guard must drop it.
+        harness.Store.Dispose();
+        harness.Scheduler.DrainUntilIdle();
+
+        Assert.IsFalse(harness.Store.Bootstrap.IsSuccess);
     }
 }

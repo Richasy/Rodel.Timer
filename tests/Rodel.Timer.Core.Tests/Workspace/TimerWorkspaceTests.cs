@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Folders;
 using Rodel.Timer.Core.History;
 using Rodel.Timer.Core.Settings;
@@ -134,6 +136,42 @@ public sealed class TimerWorkspaceTests
                 [orphan],
                 folder.Id,
                 TimerPreferences.Default));
+    }
+
+    [TestMethod]
+    public void TimerPreferences_WithExpression_ValidatesAndNormalizesProperties()
+    {
+        TimerPreferences updated = TimerPreferences.Default with
+        {
+            Theme = TimerThemeMode.Dark,
+            Background = TimerBackgroundMode.AcrylicThin,
+            Language = "zh-cn",
+            FontFamily = "  Consolas  ",
+            DailyTargetMinutes = 120,
+            LayoutMode = TimerLayoutMode.SidePanel,
+            ClockAnimationEnabled = false,
+            LastSeenVersion = "  2.0.0  ",
+        };
+
+        Assert.AreEqual(TimerThemeMode.Dark, updated.Theme);
+        Assert.AreEqual(TimerBackgroundMode.AcrylicThin, updated.Background);
+        Assert.AreEqual(TimerPreferences.ChineseLanguage, updated.Language);
+        Assert.AreEqual("Consolas", updated.FontFamily);
+        Assert.AreEqual(120, updated.DailyTargetMinutes);
+        Assert.AreEqual(TimerLayoutMode.SidePanel, updated.LayoutMode);
+        Assert.IsFalse(updated.ClockAnimationEnabled);
+        Assert.AreEqual("2.0.0", updated.LastSeenVersion);
+        Assert.IsNull((updated with { LastSeenVersion = "   " }).LastSeenVersion);
+
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => updated with { Theme = (TimerThemeMode)99 });
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => updated with { Background = (TimerBackgroundMode)99 });
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => updated with { LayoutMode = (TimerLayoutMode)99 });
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => updated with { DailyTargetMinutes = 0 });
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(
+            () => updated with { DailyTargetMinutes = TimerPreferences.MaximumDailyTargetMinutes + 1 });
+        _ = Assert.Throws<ArgumentException>(() => updated with { Language = "fr-FR" });
+        _ = Assert.Throws<ArgumentException>(() => updated with { Language = "   " });
+        _ = Assert.Throws<ArgumentException>(() => updated with { FontFamily = "   " });
     }
 
     private static TimerFolder Folder(string id, string name) => new(

@@ -7,7 +7,7 @@
 **专注的正向计时器（Windows）—— 基于 [Sprout](https://github.com/Richasy/Sprout) 以 Fluent Design 重写。**
 
 [![Platform](https://img.shields.io/badge/Windows-10%20(19041)%2B-0078D6?logo=windows&logoColor=white)](#-构建与运行)
-[![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](#-构建与运行)
+[![.NET](https://img.shields.io/badge/.NET-11-512BD4?logo=dotnet&logoColor=white)](#-构建与运行)
 [![NativeAOT](https://img.shields.io/badge/NativeAOT-single%20binary-2ea44f)](#-构建与运行)
 [![UI](https://img.shields.io/badge/UI-Sprout-1f6feb)](https://github.com/Richasy/Sprout)
 [![许可证](https://img.shields.io/badge/许可证-MIT-yellow.svg)](LICENSE)
@@ -49,9 +49,9 @@
 - ⏱️ **正向计时** —— 确定性、单调递增，无暂停态；时间只向前走。
 - 🗂️ **文件夹与历史** —— 把会话归入文件夹，并在标题栏直接浏览按文件夹分组的历史。
 - 🎯 **每日目标** —— 设定每日专注目标（分钟），看着「今日专注」不断累积。
-- 🎨 **主题与材质** —— 跟随系统 / 浅色 / 深色，以及五种窗口材质（Mica、Mica Alt、Acrylic、Acrylic Thin、Liquid Glass Wallpaper）。
+- 🎨 **主题与材质** —— 跟随系统 / 浅色 / 深色，以及四种窗口材质（Mica、Mica Alt、Acrylic、Acrylic Thin）。
 - 🔤 **字体** —— 可为整个应用选择任意已安装字体。
-- 🌐 **实时本地化** —— 中英文（简体 / 繁体）即时切换，无需重启。
+- 🌐 **实时多语言与 RTL** —— 支持 15 种语言（含阿拉伯语从右到左排版），即时切换无需重启。
 - 🪟 **紧凑悬浮** —— 折叠为一个小巧、置顶的计时器继续工作。
 - ♿ **无障碍优先** —— 稳定的 UI Automation id、可访问的名称与描述、键盘访问键，以及事务化的屏幕阅读器播报。
 - 🔒 **安全升级** —— 一次性、带兜底地导入你已有的 Work‑Timer 文件夹、历史与设置。
@@ -123,17 +123,17 @@ tests/
 >
 > **只想使用应用？** 直接从 **[Microsoft Store](https://apps.microsoft.com/detail/9N71W9G714RK)** 免费安装，无需构建。
 
-配置包源访问权限后，可用 **.NET 10 SDK** 在 Windows 10 (19041)+ 上构建：
+配置包源访问权限后，可用 **.NET 11 SDK** 在 Windows 10 (19041)+ 上构建：
 
 ```pwsh
-dotnet build   Rodel.Timer.slnx
-dotnet test    Rodel.Timer.slnx
+dotnet build   Rodel.Timer.slnx -c Release
+dotnet test    --solution Rodel.Timer.slnx -c Release --no-build
 dotnet publish src\Rodel.Timer\Rodel.Timer.csproj -c Release -r win-x64
 ```
 
 `dotnet publish` 会在 `artifacts/bin/Rodel.Timer/Release/.../publish` 下产出 NativeAOT 可执行文件与已签名的 MSIX 包。
 
-编码约定、兼容性决策和验证范围见[代码风格](docs/code-style.md)与 [Sprout 升级审查记录](docs/sprout-upgrade-review.md)。
+架构边界、编码规范与测试准则见 [ARCHITECTURE.md](docs/ARCHITECTURE.md)、[AGENTS.md](AGENTS.md) 与 [tests/GUIDELINES.md](tests/GUIDELINES.md)。
 
 若要生成 Microsoft Store 上传包，先把产品的 `Package.StoreAssociation.xml` 放在
 `src\Rodel.Timer\Rodel.Timer.csproj` 旁边（该关联文件已被 Git 忽略），然后运行：

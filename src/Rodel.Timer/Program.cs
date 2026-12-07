@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer;
 using Rodel.Timer.AppData;
 using Rodel.Timer.Core.Bootstrap;
@@ -8,15 +10,6 @@ using Rodel.Timer.Core.Settings;
 using Sprout;
 using Sprout.Backend.D2D;
 
-if (args.Contains("--selftest", StringComparer.OrdinalIgnoreCase))
-{
-    return SelfTest.Run();
-}
-
-// The default preference follows the OS preferred UI language (the "system" sentinel), mirroring the theme's System
-// default. The concrete startup language is resolved in App.OnLaunched from the framework's Application.SystemLanguage
-// (the OS preferred-languages list) — Program runs before the app exists and could only read CurrentUICulture (the
-// Windows *display* language), the wrong signal for following the preferred language.
 var defaultPreferences = new TimerPreferences(
     TimerThemeMode.System,
     TimerBackgroundMode.Mica,

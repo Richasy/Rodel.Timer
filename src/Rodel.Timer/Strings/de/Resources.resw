@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve"><value>Arbeits-Timer</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Ein fokussierter Vorwärts-Timer für Windows</value></data>
+  <data name="PreparingData" xml:space="preserve"><value>Timer-Daten werden vorbereitet…</value></data>
+  <data name="DataLoadErrorTitle" xml:space="preserve"><value>Arbeits-Timer konnte seine Daten nicht laden</value></data>
+  <data name="Folders" xml:space="preserve"><value>Ordner</value></data>
+  <data name="FoldersHelp" xml:space="preserve"><value>Timer-Ordner öffnen</value></data>
+  <data name="FoldersFlyoutSubtitle" xml:space="preserve"><value>Wählen Sie aus, wohin diese Sitzung gehört</value></data>
+  <data name="History" xml:space="preserve"><value>Verlauf</value></data>
+  <data name="HistoryHelp" xml:space="preserve"><value>Timer-Verlauf des aktuellen Ordners öffnen</value></data>
+  <data name="HistoryFlyoutSubtitle" xml:space="preserve"><value>{0} · {1} Sitzungen</value></data>
+  <data name="HistoryFlyoutSubtitleOne" xml:space="preserve"><value>{0} · {1} Sitzung</value></data>
+  <data name="Settings" xml:space="preserve"><value>Einstellungen</value></data>
+  <data name="SettingsHelp" xml:space="preserve"><value>Design, Hintergrund, Schriftart, Sprache und Tagesziel</value></data>
+  <data name="SessionTitle" xml:space="preserve"><value>Sitzungstitel</value></data>
+  <data name="SessionTitlePlaceholder" xml:space="preserve"><value>Woran arbeiten Sie?</value></data>
+  <data name="SessionTitleHelp" xml:space="preserve"><value>Der Titel, der mit dieser Timer-Sitzung gespeichert wird</value></data>
+  <data name="UntitledSession" xml:space="preserve"><value>Unbenannt</value></data>
+  <data name="StartTimer" xml:space="preserve"><value>Timer starten</value></data>
+  <data name="StartTimerHelp" xml:space="preserve"><value>Zeitmessung für die aktuelle Sitzung starten</value></data>
+  <data name="StopTimer" xml:space="preserve"><value>Timer stoppen</value></data>
+  <data name="StopTimerHelp" xml:space="preserve"><value>Zeitmessung stoppen und die abgeschlossene Sitzung zum Verlauf hinzufügen</value></data>
+  <data name="TimerReady" xml:space="preserve"><value>Bereit</value></data>
+  <data name="TimerRunning" xml:space="preserve"><value>Läuft</value></data>
+  <data name="TimerStartedAnnouncement" xml:space="preserve"><value>Timer gestartet.</value></data>
+  <data name="TimerStoppedAnnouncement" xml:space="preserve"><value>Timer bei {0} gestoppt.</value></data>
+  <data name="HistoryAddedAnnouncement" xml:space="preserve"><value>Sitzung zum Verlauf hinzugefügt.</value></data>
+  <data name="CurrentFolder" xml:space="preserve"><value>Aktueller Ordner</value></data>
+  <data name="Today" xml:space="preserve"><value>Heute</value></data>
+  <data name="DailyTarget" xml:space="preserve"><value>Tagesziel</value></data>
+  <data name="TodayTotal" xml:space="preserve"><value>Heute gesamt</value></data>
+  <data name="TodaysFocus" xml:space="preserve"><value>Heutiger Fokus</value></data>
+  <data name="MinutesUnit" xml:space="preserve"><value>Min.</value></data>
+  <data name="CompactOverlay" xml:space="preserve"><value>Kompaktansicht</value></data>
+  <data name="ExitCompactOverlay" xml:space="preserve"><value>Kompaktansicht beenden</value></data>
+  <data name="CompactOverlayHelp" xml:space="preserve"><value>Nur die wichtigsten Timer-Steuerelemente in einem kleinen Fenster immer im Vordergrund anzeigen</value></data>
+  <data name="PinWindow" xml:space="preserve"><value>Fenster anheften</value></data>
+  <data name="PinWindowHelp" xml:space="preserve"><value>Das vollständige Timer-Fenster über anderen Fenstern halten, während die Größe weiterhin geändert werden kann</value></data>
+  <data name="UnpinWindow" xml:space="preserve"><value>Fenster lösen</value></data>
+  <data name="UnpinWindowHelp" xml:space="preserve"><value>Fenster nicht mehr über anderen halten sowie Kompaktansicht und Maximieren wiederherstellen</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Ordner hinzufügen</value></data>
+  <data name="AddFolderHelp" xml:space="preserve"><value>Einen Ordner zum Organisieren von Timer-Sitzungen erstellen</value></data>
+  <data name="EditFolder" xml:space="preserve"><value>Ordner bearbeiten</value></data>
+  <data name="EditHistory" xml:space="preserve"><value>Bearbeiten</value></data>
+  <data name="HistoryDetails" xml:space="preserve"><value>Sitzungsdetails</value></data>
+  <data name="RecordedAt" xml:space="preserve"><value>Aufgezeichnet</value></data>
+  <data name="Comment" xml:space="preserve"><value>Kommentar</value></data>
+  <data name="CommentPlaceholder" xml:space="preserve"><value>Notiz hinzufügen (optional)</value></data>
+  <data name="DeleteFolder" xml:space="preserve"><value>Ordner löschen</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Ordnername</value></data>
+  <data name="FolderNamePlaceholder" xml:space="preserve"><value>Ordner benennen</value></data>
+  <data name="ChooseIcon" xml:space="preserve"><value>Symbol auswählen</value></data>
+  <data name="DefaultFolder" xml:space="preserve"><value>Standard</value></data>
+  <data name="DeleteFolderTitle" xml:space="preserve"><value>Ordner löschen?</value></data>
+  <data name="DeleteFolderMessage" xml:space="preserve"><value>Der gesamte Timer-Verlauf in diesem Ordner wird ebenfalls gelöscht. Diese Aktion kann nicht rückgängig gemacht werden.</value></data>
+  <data name="LastFolderError" xml:space="preserve"><value>Mindestens ein Timer-Ordner ist erforderlich.</value></data>
+  <data name="FolderAddedAnnouncement" xml:space="preserve"><value>Ordner hinzugefügt.</value></data>
+  <data name="FolderUpdatedAnnouncement" xml:space="preserve"><value>Ordner aktualisiert.</value></data>
+  <data name="FolderDeletedAnnouncement" xml:space="preserve"><value>Ordner gelöscht.</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>Noch keine Sitzungen in diesem Ordner.</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Sitzung verschieben</value></data>
+  <data name="MoveToFolder" xml:space="preserve"><value>In Ordner verschieben</value></data>
+  <data name="DeleteHistory" xml:space="preserve"><value>Sitzung löschen</value></data>
+  <data name="DeleteHistoryTitle" xml:space="preserve"><value>Diese Sitzung löschen?</value></data>
+  <data name="DeleteHistoryMessage" xml:space="preserve"><value>Dieser Eintrag im Timer-Verlauf wird dauerhaft gelöscht.</value></data>
+  <data name="HistoryMovedAnnouncement" xml:space="preserve"><value>Sitzung verschoben.</value></data>
+  <data name="HistoryUpdatedAnnouncement" xml:space="preserve"><value>Sitzung aktualisiert.</value></data>
+  <data name="HistoryDeletedAnnouncement" xml:space="preserve"><value>Sitzung gelöscht.</value></data>
+  <data name="Duration" xml:space="preserve"><value>Dauer</value></data>
+  <data name="Created" xml:space="preserve"><value>Erstellt</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Weitere Aktionen für {0}</value></data>
+  <data name="FolderRowHelp" xml:space="preserve"><value>Diesen Ordner auswählen; Kontextmenü für Bearbeiten und Löschen öffnen</value></data>
+  <data name="HistoryRowHelp" xml:space="preserve"><value>Kontextmenü für Verschieben und Löschen öffnen</value></data>
+  <data name="Theme" xml:space="preserve"><value>Design</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Systemeinstellung verwenden</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Hell</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Dunkel</value></data>
+  <data name="Appearance" xml:space="preserve"><value>Darstellung</value></data>
+  <data name="Focus" xml:space="preserve"><value>Fokus</value></data>
+  <data name="Regional" xml:space="preserve"><value>Region</value></data>
+  <data name="About" xml:space="preserve"><value>Info</value></data>
+  <data name="WindowBackground" xml:space="preserve"><value>Fensterhintergrund</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>Material für den Fensterhintergrund wählen; nicht verfügbare Effekte verwenden eine undurchsichtige Designoberfläche</value></data>
+  <data name="BackgroundMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundStatusMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundStatusAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundStatusAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusActive" xml:space="preserve"><value>Aktiv</value></data>
+  <data name="BackgroundStatusFallback" xml:space="preserve"><value>Fallback</value></data>
+  <data name="Font" xml:space="preserve"><value>Schriftart</value></data>
+  <data name="Language" xml:space="preserve"><value>Sprache</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>System folgen</value></data>
+  <data name="DailyTargetMinutes" xml:space="preserve"><value>Tagesziel in Minuten</value></data>
+  <data name="OpenSourceHelp" xml:space="preserve"><value>Quellcode von Rodel Timer auf GitHub öffnen</value></data>
+  <data name="ThemeDescription" xml:space="preserve"><value>Aussehen der App auswählen</value></data>
+  <data name="LanguageDescription" xml:space="preserve"><value>Anzeigesprache festlegen</value></data>
+  <data name="FontDescription" xml:space="preserve"><value>Schriftart für die gesamte App auswählen</value></data>
+  <data name="DailyTargetDescription" xml:space="preserve"><value>Ihr tägliches Fokusziel in Minuten</value></data>
+  <data name="Layout" xml:space="preserve"><value>Layout</value></data>
+  <data name="LayoutDescription" xml:space="preserve"><value>Festlegen, wo die Ordner- und Verlaufslisten geöffnet werden</value></data>
+  <data name="LayoutFlyout" xml:space="preserve"><value>Titelleisten-Flyouts</value></data>
+  <data name="LayoutSidePanel" xml:space="preserve"><value>Seitenbereiche in der Fußzeile</value></data>
+  <data name="ClockAnimation" xml:space="preserve"><value>Rollende Uhr</value></data>
+  <data name="ClockAnimationDescription" xml:space="preserve"><value>Ziffern bei Zeitänderung rollen lassen; für eine statische Uhr deaktivieren</value></data>
+  <data name="OpenOnGitHub" xml:space="preserve"><value>Auf GitHub öffnen</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Neuigkeiten</value></data>
+  <data name="WhatsNewBody" xml:space="preserve"><value>Leistungsverbesserungen.</value></data>
+  <data name="Save" xml:space="preserve"><value>Speichern</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="Delete" xml:space="preserve"><value>Löschen</value></data>
+  <data name="Done" xml:space="preserve"><value>Fertig</value></data>
+  <data name="Retry" xml:space="preserve"><value>Erneut versuchen</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Ihre Änderungen konnten nicht gespeichert werden.</value></data>
+  <data name="MigrationWarnings" xml:space="preserve"><value>{0} Migrationswarnung(en) müssen überprüft werden.</value></data>
+  <data name="MigrationWarningsTitle" xml:space="preserve"><value>Migrationswarnungen</value></data>
+  <data name="HistoryItemAccessibleDescription" xml:space="preserve"><value>{0}, Dauer {1}, aufgezeichnet {2}</value></data>
+  <data name="SelectedIconStatus" xml:space="preserve"><value>Ausgewähltes Symbol</value></data>
+  <data name="FolderIconActivity" xml:space="preserve"><value>Aktivität</value></data>
+  <data name="FolderIconAirplay" xml:space="preserve"><value>AirPlay</value></data>
+  <data name="FolderIconAlertTriangle" xml:space="preserve"><value>Warnung</value></data>
+  <data name="FolderIconAnchor" xml:space="preserve"><value>Anker</value></data>
+  <data name="FolderIconAperture" xml:space="preserve"><value>Blende</value></data>
+  <data name="FolderIconArchive" xml:space="preserve"><value>Archiv</value></data>
+  <data name="FolderIconAward" xml:space="preserve"><value>Auszeichnung</value></data>
+  <data name="FolderIconBarChart" xml:space="preserve"><value>Säulendiagramm</value></data>
+  <data name="FolderIconBarChart2" xml:space="preserve"><value>Balkendiagramm</value></data>
+  <data name="FolderIconBattery" xml:space="preserve"><value>Akku</value></data>
+  <data name="FolderIconBluetooth" xml:space="preserve"><value>Bluetooth</value></data>
+  <data name="FolderIconBook" xml:space="preserve"><value>Buch</value></data>
+  <data name="FolderIconBookmark" xml:space="preserve"><value>Lesezeichen</value></data>
+  <data name="FolderIconBox" xml:space="preserve"><value>Box</value></data>
+  <data name="FolderIconBriefcase" xml:space="preserve"><value>Aktentasche</value></data>
+  <data name="FolderIconCalendar" xml:space="preserve"><value>Kalender</value></data>
+  <data name="FolderIconCamera" xml:space="preserve"><value>Kamera</value></data>
+  <data name="FolderIconCast" xml:space="preserve"><value>Übertragen</value></data>
+  <data name="FolderIconChrome" xml:space="preserve"><value>Browser</value></data>
+  <data name="FolderIconClipboard" xml:space="preserve"><value>Zwischenablage</value></data>
+  <data name="FolderIconClock" xml:space="preserve"><value>Uhr</value></data>
+  <data name="FolderIconCloud" xml:space="preserve"><value>Cloud</value></data>
+  <data name="FolderIconCode" xml:space="preserve"><value>Code</value></data>
+  <data name="FolderIconCoffee" xml:space="preserve"><value>Kaffee</value></data>
+  <data name="FolderIconCpu" xml:space="preserve"><value>Prozessor</value></data>
+  <data name="FolderIconCreditCard" xml:space="preserve"><value>Kreditkarte</value></data>
+  <data name="FolderIconDisc" xml:space="preserve"><value>Disc</value></data>
+  <data name="FolderIconEdit" xml:space="preserve"><value>Bearbeiten</value></data>
+  <data name="FolderIconEye" xml:space="preserve"><value>Auge</value></data>
+  <data name="FolderIconFacebook" xml:space="preserve"><value>Community</value></data>
+  <data name="FolderIconFeather" xml:space="preserve"><value>Feder</value></data>
+  <data name="FolderIconFigma" xml:space="preserve"><value>Design</value></data>
+  <data name="FolderIconFile" xml:space="preserve"><value>Datei</value></data>
+  <data name="FolderIconFolder" xml:space="preserve"><value>Ordner</value></data>
+  <data name="FolderIconFramer" xml:space="preserve"><value>Rahmen</value></data>
+  <data name="FolderIconGift" xml:space="preserve"><value>Geschenk</value></data>
+  <data name="FolderIconHome" xml:space="preserve"><value>Startseite</value></data>
+  <data name="FolderIconImage" xml:space="preserve"><value>Bild</value></data>
+  <data name="FolderIconInbox" xml:space="preserve"><value>Posteingang</value></data>
+  <data name="FolderIconInfo" xml:space="preserve"><value>Info</value></data>
+</root>

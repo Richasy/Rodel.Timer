@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Tests.TestSupport;
 
 namespace Rodel.Timer.Tests.Presentation;
@@ -168,5 +170,18 @@ public sealed class TimerAppStoreSaveTests
 
         Assert.AreEqual(2, harness.SaveCount);
         Assert.AreEqual("still unavailable", harness.Store.SaveState.Error?.Message);
+    }
+
+    [TestMethod]
+    public void Dispose_CancelsThePendingDebounceTimer()
+    {
+        using var harness = new TimerStoreHarness();
+        harness.LoadToReady();
+        harness.Store.UpdateDailyTarget(90);
+        Assert.IsGreaterThan(0, harness.Scheduler.PendingCallbackCount);
+
+        harness.Store.Dispose();
+
+        Assert.AreEqual(0, harness.Scheduler.PendingCallbackCount);
     }
 }

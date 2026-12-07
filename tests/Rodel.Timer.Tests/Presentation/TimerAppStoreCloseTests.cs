@@ -1,3 +1,6 @@
+// Copyright (c) Richasy. All rights reserved.
+
+using Rodel.Timer.Core.Settings;
 using Rodel.Timer.Tests.TestSupport;
 
 namespace Rodel.Timer.Tests.Presentation;
@@ -133,5 +136,32 @@ public sealed class TimerAppStoreCloseTests
         // Not closing: mutations still work.
         harness.Store.UpdateDailyTarget(91);
         Assert.AreEqual(91, harness.Store.Preferences.DailyTargetMinutes);
+    }
+
+    [TestMethod]
+    public void Dispose_MakesEveryPublicMethodThrowObjectDisposed()
+    {
+        using var harness = new TimerStoreHarness();
+        harness.LoadToReady();
+        harness.Store.Dispose();
+
+        Assert.Throws<ObjectDisposedException>(() => harness.Store.LoadAsync());
+        Assert.Throws<ObjectDisposedException>(harness.Store.Tick);
+        Assert.Throws<ObjectDisposedException>(() => harness.Store.SelectFolder(TimerStoreHarness.FolderAId));
+        Assert.Throws<ObjectDisposedException>(() => harness.Store.UpdateBackground(TimerBackgroundMode.MicaAlt));
+        Assert.Throws<ObjectDisposedException>(() => harness.Store.UpdateDailyTarget(90));
+        Assert.Throws<ObjectDisposedException>(harness.Store.StartTimer);
+        Assert.Throws<ObjectDisposedException>(() => harness.Store.CloseAsync());
+        Assert.Throws<ObjectDisposedException>(() => harness.Store.FlushSaveAsync());
+    }
+
+    [TestMethod]
+    public void Dispose_IsIdempotent()
+    {
+        using var harness = new TimerStoreHarness();
+        harness.LoadToReady();
+
+        harness.Store.Dispose();
+        harness.Store.Dispose();
     }
 }

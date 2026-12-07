@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Bootstrap;
 using Rodel.Timer.Core.Folders;
 using Rodel.Timer.Core.History;
@@ -187,25 +189,26 @@ public sealed class TimerAppStoreMutationTests
     }
 
     [TestMethod]
-    public void PreferenceMutations_PreserveEveryOtherField()
+    public void InvalidPreferenceMutations_ThrowWithoutMutatingWorkspaceOrBumpingRevision()
     {
         using var harness = new TimerStoreHarness();
         harness.LoadToReady();
+        TimerPreferences before = harness.Store.Preferences;
+        int revisionBefore = harness.Store.Revision;
 
-        harness.Store.UpdateLanguage("zh-CN");
-        harness.Store.UpdateBackground(TimerBackgroundMode.AcrylicThin);
-        harness.Store.UpdateFontFamily("Consolas");
-        harness.Store.UpdateDailyTarget(120);
-        harness.Store.UpdateLastSeenVersion("2.0.0");
-        harness.Store.UpdateTheme(TimerThemeMode.Dark);
+        _ = Assert.Throws<ArgumentException>(() => harness.Store.UpdateLanguage("fr-FR"));
+        _ = Assert.Throws<ArgumentException>(() => harness.Store.UpdateLanguage("   "));
+        _ = Assert.Throws<ArgumentException>(() => harness.Store.UpdateFontFamily("   "));
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => harness.Store.UpdateDailyTarget(0));
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(
+            () => harness.Store.UpdateDailyTarget(TimerPreferences.MaximumDailyTargetMinutes + 1));
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => harness.Store.UpdateTheme((TimerThemeMode)99));
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => harness.Store.UpdateBackground((TimerBackgroundMode)99));
+        _ = Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => harness.Store.UpdateLayoutMode((TimerLayoutMode)99));
 
-        TimerPreferences preferences = harness.Store.Preferences;
-        Assert.AreEqual(TimerThemeMode.Dark, preferences.Theme);
-        Assert.AreEqual(TimerBackgroundMode.AcrylicThin, preferences.Background);
-        Assert.AreEqual("zh-CN", preferences.Language);
-        Assert.AreEqual("Consolas", preferences.FontFamily);
-        Assert.AreEqual(120, preferences.DailyTargetMinutes);
-        Assert.AreEqual("2.0.0", preferences.LastSeenVersion);
+        Assert.AreEqual(before, harness.Store.Preferences);
+        Assert.AreEqual(revisionBefore, harness.Store.Revision);
+        Assert.AreEqual(0, harness.Scheduler.PendingCallbackCount);
     }
 
     [TestMethod]

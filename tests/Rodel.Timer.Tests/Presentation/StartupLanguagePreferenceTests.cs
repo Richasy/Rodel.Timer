@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Persistence;
 using Rodel.Timer.Core.Settings;
 using Rodel.Timer.Presentation;

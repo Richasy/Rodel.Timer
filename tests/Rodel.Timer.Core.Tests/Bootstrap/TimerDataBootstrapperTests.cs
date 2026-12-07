@@ -1,8 +1,11 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Bootstrap;
 using Rodel.Timer.Core.Migration;
 using Rodel.Timer.Core.Persistence;
 using Rodel.Timer.Core.Settings;
 using Rodel.Timer.Core.Tests.TestSupport;
+using Rodel.Timer.Tests.TestSupport;
 
 namespace Rodel.Timer.Core.Tests.Bootstrap;
 

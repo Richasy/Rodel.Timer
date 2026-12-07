@@ -16,4 +16,8 @@
     <ProjectReference Include="..\..\src\Rodel.Timer.Core\Rodel.Timer.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Include="..\Shared\ManualTimeProvider.cs" Link="TestSupport\ManualTimeProvider.cs" />
+  </ItemGroup>
+
 </Project>

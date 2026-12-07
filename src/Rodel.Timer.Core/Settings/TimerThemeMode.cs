@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 namespace Rodel.Timer.Core.Settings;
 
 /// <summary>The application's theme preference.</summary>

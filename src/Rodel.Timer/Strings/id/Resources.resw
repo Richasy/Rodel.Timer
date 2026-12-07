@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve"><value>Timer Kerja</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Timer hitung maju yang fokus untuk Windows</value></data>
+  <data name="PreparingData" xml:space="preserve"><value>Menyiapkan data timer Anda…</value></data>
+  <data name="DataLoadErrorTitle" xml:space="preserve"><value>Timer Kerja tidak dapat memuat datanya</value></data>
+  <data name="Folders" xml:space="preserve"><value>Folder</value></data>
+  <data name="FoldersHelp" xml:space="preserve"><value>Buka folder timer</value></data>
+  <data name="FoldersFlyoutSubtitle" xml:space="preserve"><value>Pilih folder untuk sesi ini</value></data>
+  <data name="History" xml:space="preserve"><value>Riwayat</value></data>
+  <data name="HistoryHelp" xml:space="preserve"><value>Buka riwayat timer untuk folder saat ini</value></data>
+  <data name="HistoryFlyoutSubtitle" xml:space="preserve"><value>{0} · {1} sesi</value></data>
+  <data name="HistoryFlyoutSubtitleOne" xml:space="preserve"><value>{0} · {1} sesi</value></data>
+  <data name="Settings" xml:space="preserve"><value>Pengaturan</value></data>
+  <data name="SettingsHelp" xml:space="preserve"><value>Tema, latar belakang, font, bahasa, dan target harian</value></data>
+  <data name="SessionTitle" xml:space="preserve"><value>Judul sesi</value></data>
+  <data name="SessionTitlePlaceholder" xml:space="preserve"><value>Apa yang sedang Anda kerjakan?</value></data>
+  <data name="SessionTitleHelp" xml:space="preserve"><value>Judul yang disimpan bersama sesi timer ini</value></data>
+  <data name="UntitledSession" xml:space="preserve"><value>Tanpa judul</value></data>
+  <data name="StartTimer" xml:space="preserve"><value>Mulai timer</value></data>
+  <data name="StartTimerHelp" xml:space="preserve"><value>Mulai menghitung waktu sesi saat ini</value></data>
+  <data name="StopTimer" xml:space="preserve"><value>Hentikan timer</value></data>
+  <data name="StopTimerHelp" xml:space="preserve"><value>Hentikan perhitungan waktu dan tambahkan sesi yang selesai ke riwayat</value></data>
+  <data name="TimerReady" xml:space="preserve"><value>Siap</value></data>
+  <data name="TimerRunning" xml:space="preserve"><value>Menghitung</value></data>
+  <data name="TimerStartedAnnouncement" xml:space="preserve"><value>Timer dimulai.</value></data>
+  <data name="TimerStoppedAnnouncement" xml:space="preserve"><value>Timer dihentikan pada {0}.</value></data>
+  <data name="HistoryAddedAnnouncement" xml:space="preserve"><value>Sesi ditambahkan ke riwayat.</value></data>
+  <data name="CurrentFolder" xml:space="preserve"><value>Folder saat ini</value></data>
+  <data name="Today" xml:space="preserve"><value>Hari ini</value></data>
+  <data name="DailyTarget" xml:space="preserve"><value>Target harian</value></data>
+  <data name="TodayTotal" xml:space="preserve"><value>Total hari ini</value></data>
+  <data name="TodaysFocus" xml:space="preserve"><value>Fokus hari ini</value></data>
+  <data name="MinutesUnit" xml:space="preserve"><value>mnt</value></data>
+  <data name="CompactOverlay" xml:space="preserve"><value>Hamparan ringkas</value></data>
+  <data name="ExitCompactOverlay" xml:space="preserve"><value>Keluar dari hamparan ringkas</value></data>
+  <data name="CompactOverlayHelp" xml:space="preserve"><value>Tampilkan hanya kontrol timer penting dalam jendela kecil yang selalu di atas</value></data>
+  <data name="PinWindow" xml:space="preserve"><value>Sematkan jendela</value></data>
+  <data name="PinWindowHelp" xml:space="preserve"><value>Pertahankan jendela timer penuh di atas jendela lain sambil tetap dapat diubah ukurannya</value></data>
+  <data name="UnpinWindow" xml:space="preserve"><value>Lepas sematan jendela</value></data>
+  <data name="UnpinWindowHelp" xml:space="preserve"><value>Berhenti mempertahankan jendela di atas jendela lain serta pulihkan hamparan ringkas dan maksimalkan</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Tambah folder</value></data>
+  <data name="AddFolderHelp" xml:space="preserve"><value>Buat folder untuk mengatur sesi timer</value></data>
+  <data name="EditFolder" xml:space="preserve"><value>Edit folder</value></data>
+  <data name="EditHistory" xml:space="preserve"><value>Edit</value></data>
+  <data name="HistoryDetails" xml:space="preserve"><value>Detail sesi</value></data>
+  <data name="RecordedAt" xml:space="preserve"><value>Dicatat</value></data>
+  <data name="Comment" xml:space="preserve"><value>Komentar</value></data>
+  <data name="CommentPlaceholder" xml:space="preserve"><value>Tambahkan catatan (opsional)</value></data>
+  <data name="DeleteFolder" xml:space="preserve"><value>Hapus folder</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Nama folder</value></data>
+  <data name="FolderNamePlaceholder" xml:space="preserve"><value>Beri nama folder ini</value></data>
+  <data name="ChooseIcon" xml:space="preserve"><value>Pilih ikon</value></data>
+  <data name="DefaultFolder" xml:space="preserve"><value>Bawaan</value></data>
+  <data name="DeleteFolderTitle" xml:space="preserve"><value>Hapus folder?</value></data>
+  <data name="DeleteFolderMessage" xml:space="preserve"><value>Semua riwayat timer di dalam folder ini juga akan dihapus. Tindakan ini tidak dapat dibatalkan.</value></data>
+  <data name="LastFolderError" xml:space="preserve"><value>Minimal satu folder timer diperlukan.</value></data>
+  <data name="FolderAddedAnnouncement" xml:space="preserve"><value>Folder ditambahkan.</value></data>
+  <data name="FolderUpdatedAnnouncement" xml:space="preserve"><value>Folder diperbarui.</value></data>
+  <data name="FolderDeletedAnnouncement" xml:space="preserve"><value>Folder dihapus.</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>Belum ada sesi di folder ini.</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Pindahkan sesi</value></data>
+  <data name="MoveToFolder" xml:space="preserve"><value>Pindahkan ke folder</value></data>
+  <data name="DeleteHistory" xml:space="preserve"><value>Hapus sesi</value></data>
+  <data name="DeleteHistoryTitle" xml:space="preserve"><value>Hapus sesi ini?</value></data>
+  <data name="DeleteHistoryMessage" xml:space="preserve"><value>Entri riwayat timer ini akan dihapus secara permanen.</value></data>
+  <data name="HistoryMovedAnnouncement" xml:space="preserve"><value>Sesi dipindahkan.</value></data>
+  <data name="HistoryUpdatedAnnouncement" xml:space="preserve"><value>Sesi diperbarui.</value></data>
+  <data name="HistoryDeletedAnnouncement" xml:space="preserve"><value>Sesi dihapus.</value></data>
+  <data name="Duration" xml:space="preserve"><value>Durasi</value></data>
+  <data name="Created" xml:space="preserve"><value>Dibuat</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Tindakan lainnya untuk {0}</value></data>
+  <data name="FolderRowHelp" xml:space="preserve"><value>Pilih folder ini; buka menu konteksnya untuk mengedit atau menghapus</value></data>
+  <data name="HistoryRowHelp" xml:space="preserve"><value>Buka menu konteks untuk memindahkan atau menghapus</value></data>
+  <data name="Theme" xml:space="preserve"><value>Tema</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Gunakan pengaturan sistem</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Terang</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Gelap</value></data>
+  <data name="Appearance" xml:space="preserve"><value>Tampilan</value></data>
+  <data name="Focus" xml:space="preserve"><value>Fokus</value></data>
+  <data name="Regional" xml:space="preserve"><value>Wilayah</value></data>
+  <data name="About" xml:space="preserve"><value>Tentang</value></data>
+  <data name="WindowBackground" xml:space="preserve"><value>Latar belakang jendela</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>Pilih material kanvas jendela; efek yang tidak tersedia menggunakan permukaan tema solid</value></data>
+  <data name="BackgroundMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundStatusMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundStatusAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundStatusAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusActive" xml:space="preserve"><value>Aktif</value></data>
+  <data name="BackgroundStatusFallback" xml:space="preserve"><value>Cadangan</value></data>
+  <data name="Font" xml:space="preserve"><value>Font</value></data>
+  <data name="Language" xml:space="preserve"><value>Bahasa</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>Ikuti sistem</value></data>
+  <data name="DailyTargetMinutes" xml:space="preserve"><value>Target harian dalam menit</value></data>
+  <data name="OpenSourceHelp" xml:space="preserve"><value>Buka kode sumber Rodel Timer di GitHub</value></data>
+  <data name="ThemeDescription" xml:space="preserve"><value>Pilih tampilan aplikasi</value></data>
+  <data name="LanguageDescription" xml:space="preserve"><value>Atur bahasa tampilan</value></data>
+  <data name="FontDescription" xml:space="preserve"><value>Pilih font yang digunakan di seluruh aplikasi</value></data>
+  <data name="DailyTargetDescription" xml:space="preserve"><value>Target fokus harian Anda dalam menit</value></data>
+  <data name="Layout" xml:space="preserve"><value>Tata letak</value></data>
+  <data name="LayoutDescription" xml:space="preserve"><value>Pilih lokasi tempat daftar folder dan riwayat dibuka</value></data>
+  <data name="LayoutFlyout" xml:space="preserve"><value>Panel pop-up bilah judul</value></data>
+  <data name="LayoutSidePanel" xml:space="preserve"><value>Panel samping footer</value></data>
+  <data name="ClockAnimation" xml:space="preserve"><value>Jam bergulir</value></data>
+  <data name="ClockAnimationDescription" xml:space="preserve"><value>Gulir angka saat waktu berubah; matikan untuk jam statis</value></data>
+  <data name="OpenOnGitHub" xml:space="preserve"><value>Buka di GitHub</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Yang baru</value></data>
+  <data name="WhatsNewBody" xml:space="preserve"><value>Peningkatan performa.</value></data>
+  <data name="Save" xml:space="preserve"><value>Simpan</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Batal</value></data>
+  <data name="Delete" xml:space="preserve"><value>Hapus</value></data>
+  <data name="Done" xml:space="preserve"><value>Selesai</value></data>
+  <data name="Retry" xml:space="preserve"><value>Coba lagi</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Perubahan Anda tidak dapat disimpan.</value></data>
+  <data name="MigrationWarnings" xml:space="preserve"><value>{0} peringatan migrasi perlu ditinjau.</value></data>
+  <data name="MigrationWarningsTitle" xml:space="preserve"><value>Peringatan migrasi</value></data>
+  <data name="HistoryItemAccessibleDescription" xml:space="preserve"><value>{0}, durasi {1}, dicatat {2}</value></data>
+  <data name="SelectedIconStatus" xml:space="preserve"><value>Ikon yang dipilih</value></data>
+  <data name="FolderIconActivity" xml:space="preserve"><value>Aktivitas</value></data>
+  <data name="FolderIconAirplay" xml:space="preserve"><value>AirPlay</value></data>
+  <data name="FolderIconAlertTriangle" xml:space="preserve"><value>Peringatan</value></data>
+  <data name="FolderIconAnchor" xml:space="preserve"><value>Jangkar</value></data>
+  <data name="FolderIconAperture" xml:space="preserve"><value>Bukaan lensa</value></data>
+  <data name="FolderIconArchive" xml:space="preserve"><value>Arsip</value></data>
+  <data name="FolderIconAward" xml:space="preserve"><value>Penghargaan</value></data>
+  <data name="FolderIconBarChart" xml:space="preserve"><value>Diagram batang</value></data>
+  <data name="FolderIconBarChart2" xml:space="preserve"><value>Diagram batang (horizontal)</value></data>
+  <data name="FolderIconBattery" xml:space="preserve"><value>Baterai</value></data>
+  <data name="FolderIconBluetooth" xml:space="preserve"><value>Bluetooth</value></data>
+  <data name="FolderIconBook" xml:space="preserve"><value>Buku</value></data>
+  <data name="FolderIconBookmark" xml:space="preserve"><value>Markah</value></data>
+  <data name="FolderIconBox" xml:space="preserve"><value>Kotak</value></data>
+  <data name="FolderIconBriefcase" xml:space="preserve"><value>Tas kerja</value></data>
+  <data name="FolderIconCalendar" xml:space="preserve"><value>Kalender</value></data>
+  <data name="FolderIconCamera" xml:space="preserve"><value>Kamera</value></data>
+  <data name="FolderIconCast" xml:space="preserve"><value>Transmisi</value></data>
+  <data name="FolderIconChrome" xml:space="preserve"><value>Browser</value></data>
+  <data name="FolderIconClipboard" xml:space="preserve"><value>Papan klip</value></data>
+  <data name="FolderIconClock" xml:space="preserve"><value>Jam</value></data>
+  <data name="FolderIconCloud" xml:space="preserve"><value>Awan</value></data>
+  <data name="FolderIconCode" xml:space="preserve"><value>Kode</value></data>
+  <data name="FolderIconCoffee" xml:space="preserve"><value>Kopi</value></data>
+  <data name="FolderIconCpu" xml:space="preserve"><value>Prosesor</value></data>
+  <data name="FolderIconCreditCard" xml:space="preserve"><value>Kartu kredit</value></data>
+  <data name="FolderIconDisc" xml:space="preserve"><value>Disk</value></data>
+  <data name="FolderIconEdit" xml:space="preserve"><value>Edit</value></data>
+  <data name="FolderIconEye" xml:space="preserve"><value>Mata</value></data>
+  <data name="FolderIconFacebook" xml:space="preserve"><value>Komunitas</value></data>
+  <data name="FolderIconFeather" xml:space="preserve"><value>Bulu</value></data>
+  <data name="FolderIconFigma" xml:space="preserve"><value>Desain</value></data>
+  <data name="FolderIconFile" xml:space="preserve"><value>File</value></data>
+  <data name="FolderIconFolder" xml:space="preserve"><value>Folder</value></data>
+  <data name="FolderIconFramer" xml:space="preserve"><value>Bingkai</value></data>
+  <data name="FolderIconGift" xml:space="preserve"><value>Hadiah</value></data>
+  <data name="FolderIconHome" xml:space="preserve"><value>Rumah</value></data>
+  <data name="FolderIconImage" xml:space="preserve"><value>Gambar</value></data>
+  <data name="FolderIconInbox" xml:space="preserve"><value>Kotak masuk</value></data>
+  <data name="FolderIconInfo" xml:space="preserve"><value>Info</value></data>
+</root>

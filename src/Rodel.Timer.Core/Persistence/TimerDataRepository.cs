@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using System.Text.Json;
 
 using Rodel.Timer.Core.Workspace;
@@ -52,26 +54,28 @@ public sealed class TimerDataRepository : IDisposable
 
             try
             {
-                await using FileStream stream = new(
+                FileStream stream = new(
                     FilePath,
                     FileMode.Open,
                     FileAccess.Read,
                     FileShare.Read,
                     bufferSize: 64 * 1024,
                     FileOptions.Asynchronous | FileOptions.SequentialScan);
-
-                TimerDataDocument? document = await JsonSerializer.DeserializeAsync(
-                        stream,
-                        TimerDataJsonContext.Default.TimerDataDocument,
-                        cancellationToken)
-                    .ConfigureAwait(false);
-
-                if (document is null)
+                await using (stream.ConfigureAwait(false))
                 {
-                    throw new JsonException("The timer data document is empty.");
-                }
+                    TimerDataDocument? document = await JsonSerializer.DeserializeAsync(
+                            stream,
+                            TimerDataJsonContext.Default.TimerDataDocument,
+                            cancellationToken)
+                        .ConfigureAwait(false);
 
-                return TimerDataMapper.FromDocument(document);
+                    if (document is null)
+                    {
+                        throw new JsonException("The timer data document is empty.");
+                    }
+
+                    return TimerDataMapper.FromDocument(document);
+                }
             }
             catch (OperationCanceledException)
             {
@@ -131,13 +135,14 @@ public sealed class TimerDataRepository : IDisposable
                     Directory.CreateDirectory(directory);
                 }
 
-                await using (FileStream stream = new(
+                FileStream stream = new(
                     temporaryPath,
                     FileMode.CreateNew,
                     FileAccess.Write,
                     FileShare.None,
                     bufferSize: 64 * 1024,
-                    FileOptions.Asynchronous | FileOptions.WriteThrough))
+                    FileOptions.Asynchronous | FileOptions.WriteThrough);
+                await using (stream.ConfigureAwait(false))
                 {
                     await JsonSerializer.SerializeAsync(
                             stream,

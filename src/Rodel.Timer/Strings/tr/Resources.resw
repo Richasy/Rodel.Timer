@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve"><value>Çalışma Zamanlayıcısı</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Windows için odaklı bir ileri sayım zamanlayıcısı</value></data>
+  <data name="PreparingData" xml:space="preserve"><value>Zamanlayıcı verileriniz hazırlanıyor…</value></data>
+  <data name="DataLoadErrorTitle" xml:space="preserve"><value>Çalışma Zamanlayıcısı verilerini yükleyemedi</value></data>
+  <data name="Folders" xml:space="preserve"><value>Klasörler</value></data>
+  <data name="FoldersHelp" xml:space="preserve"><value>Zamanlayıcı klasörlerini aç</value></data>
+  <data name="FoldersFlyoutSubtitle" xml:space="preserve"><value>Bu oturumun ait olduğu klasörü seçin</value></data>
+  <data name="History" xml:space="preserve"><value>Geçmiş</value></data>
+  <data name="HistoryHelp" xml:space="preserve"><value>Geçerli klasörün zamanlayıcı geçmişini aç</value></data>
+  <data name="HistoryFlyoutSubtitle" xml:space="preserve"><value>{0} · {1} oturum</value></data>
+  <data name="HistoryFlyoutSubtitleOne" xml:space="preserve"><value>{0} · {1} oturum</value></data>
+  <data name="Settings" xml:space="preserve"><value>Ayarlar</value></data>
+  <data name="SettingsHelp" xml:space="preserve"><value>Tema, arka plan, yazı tipi, dil ve günlük hedef</value></data>
+  <data name="SessionTitle" xml:space="preserve"><value>Oturum başlığı</value></data>
+  <data name="SessionTitlePlaceholder" xml:space="preserve"><value>Ne üzerinde çalışıyorsunuz?</value></data>
+  <data name="SessionTitleHelp" xml:space="preserve"><value>Bu zamanlayıcı oturumuyla birlikte kaydedilen başlık</value></data>
+  <data name="UntitledSession" xml:space="preserve"><value>Adsız</value></data>
+  <data name="StartTimer" xml:space="preserve"><value>Zamanlayıcıyı başlat</value></data>
+  <data name="StartTimerHelp" xml:space="preserve"><value>Geçerli oturum için süre tutmayı başlat</value></data>
+  <data name="StopTimer" xml:space="preserve"><value>Zamanlayıcıyı durdur</value></data>
+  <data name="StopTimerHelp" xml:space="preserve"><value>Süre tutmayı durdur ve tamamlanan oturumu geçmişe ekle</value></data>
+  <data name="TimerReady" xml:space="preserve"><value>Hazır</value></data>
+  <data name="TimerRunning" xml:space="preserve"><value>Süre tutuluyor</value></data>
+  <data name="TimerStartedAnnouncement" xml:space="preserve"><value>Zamanlayıcı başlatıldı.</value></data>
+  <data name="TimerStoppedAnnouncement" xml:space="preserve"><value>Zamanlayıcı {0} süresinde durduruldu.</value></data>
+  <data name="HistoryAddedAnnouncement" xml:space="preserve"><value>Oturum geçmişe eklendi.</value></data>
+  <data name="CurrentFolder" xml:space="preserve"><value>Geçerli klasör</value></data>
+  <data name="Today" xml:space="preserve"><value>Bugün</value></data>
+  <data name="DailyTarget" xml:space="preserve"><value>Günlük hedef</value></data>
+  <data name="TodayTotal" xml:space="preserve"><value>Bugünkü toplam</value></data>
+  <data name="TodaysFocus" xml:space="preserve"><value>Bugünkü odaklanma</value></data>
+  <data name="MinutesUnit" xml:space="preserve"><value>dk</value></data>
+  <data name="CompactOverlay" xml:space="preserve"><value>Kompakt yer paylaşımı</value></data>
+  <data name="ExitCompactOverlay" xml:space="preserve"><value>Kompakt yer paylaşımından çık</value></data>
+  <data name="CompactOverlayHelp" xml:space="preserve"><value>Her zaman üstte kalan küçük bir pencerede yalnızca temel zamanlayıcı denetimlerini göster</value></data>
+  <data name="PinWindow" xml:space="preserve"><value>Pencereyi sabitle</value></data>
+  <data name="PinWindowHelp" xml:space="preserve"><value>Tam zamanlayıcı penceresini yeniden boyutlandırılabilir şekilde diğer pencerelerin üzerinde tut</value></data>
+  <data name="UnpinWindow" xml:space="preserve"><value>Pencere sabitlemesini kaldır</value></data>
+  <data name="UnpinWindowHelp" xml:space="preserve"><value>Pencereyi diğerlerinin üzerinde tutmayı bırak ve kompakt yer paylaşımı ile ekranı kaplama seçeneklerini geri yükle</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Klasör ekle</value></data>
+  <data name="AddFolderHelp" xml:space="preserve"><value>Zamanlayıcı oturumlarını düzenlemek için bir klasör oluştur</value></data>
+  <data name="EditFolder" xml:space="preserve"><value>Klasörü düzenle</value></data>
+  <data name="EditHistory" xml:space="preserve"><value>Düzenle</value></data>
+  <data name="HistoryDetails" xml:space="preserve"><value>Oturum ayrıntıları</value></data>
+  <data name="RecordedAt" xml:space="preserve"><value>Kayıt zamanı</value></data>
+  <data name="Comment" xml:space="preserve"><value>Açıklama</value></data>
+  <data name="CommentPlaceholder" xml:space="preserve"><value>Not ekleyin (isteğe bağlı)</value></data>
+  <data name="DeleteFolder" xml:space="preserve"><value>Klasörü sil</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Klasör adı</value></data>
+  <data name="FolderNamePlaceholder" xml:space="preserve"><value>Bu klasöre bir ad verin</value></data>
+  <data name="ChooseIcon" xml:space="preserve"><value>Bir simge seçin</value></data>
+  <data name="DefaultFolder" xml:space="preserve"><value>Varsayılan</value></data>
+  <data name="DeleteFolderTitle" xml:space="preserve"><value>Klasör silinsin mi?</value></data>
+  <data name="DeleteFolderMessage" xml:space="preserve"><value>Bu klasördeki tüm zamanlayıcı geçmişi de silinecektir. Bu işlem geri alınamaz.</value></data>
+  <data name="LastFolderError" xml:space="preserve"><value>En az bir zamanlayıcı klasörü gereklidir.</value></data>
+  <data name="FolderAddedAnnouncement" xml:space="preserve"><value>Klasör eklendi.</value></data>
+  <data name="FolderUpdatedAnnouncement" xml:space="preserve"><value>Klasör güncellendi.</value></data>
+  <data name="FolderDeletedAnnouncement" xml:space="preserve"><value>Klasör silindi.</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>Bu klasörde henüz oturum yok.</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Oturumu taşı</value></data>
+  <data name="MoveToFolder" xml:space="preserve"><value>Klasöre taşı</value></data>
+  <data name="DeleteHistory" xml:space="preserve"><value>Oturumu sil</value></data>
+  <data name="DeleteHistoryTitle" xml:space="preserve"><value>Bu oturum silinsin mi?</value></data>
+  <data name="DeleteHistoryMessage" xml:space="preserve"><value>Bu zamanlayıcı geçmişi kaydı kalıcı olarak silinecektir.</value></data>
+  <data name="HistoryMovedAnnouncement" xml:space="preserve"><value>Oturum taşındı.</value></data>
+  <data name="HistoryUpdatedAnnouncement" xml:space="preserve"><value>Oturum güncellendi.</value></data>
+  <data name="HistoryDeletedAnnouncement" xml:space="preserve"><value>Oturum silindi.</value></data>
+  <data name="Duration" xml:space="preserve"><value>Süre</value></data>
+  <data name="Created" xml:space="preserve"><value>Oluşturulma</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>{0} için diğer eylemler</value></data>
+  <data name="FolderRowHelp" xml:space="preserve"><value>Bu klasörü seçin; düzenlemek veya silmek için bağlam menüsünü açın</value></data>
+  <data name="HistoryRowHelp" xml:space="preserve"><value>Taşımak veya silmek için bağlam menüsünü açın</value></data>
+  <data name="Theme" xml:space="preserve"><value>Tema</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Sistem ayarını kullan</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Açık</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Koyu</value></data>
+  <data name="Appearance" xml:space="preserve"><value>Görünüm</value></data>
+  <data name="Focus" xml:space="preserve"><value>Odak</value></data>
+  <data name="Regional" xml:space="preserve"><value>Bölgesel</value></data>
+  <data name="About" xml:space="preserve"><value>Hakkında</value></data>
+  <data name="WindowBackground" xml:space="preserve"><value>Pencere arka planı</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>Pencere yüzeyi malzemesini seçin; kullanılamayan efektler opak tema yüzeyi kullanır</value></data>
+  <data name="BackgroundMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundStatusMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundStatusAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundStatusAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusActive" xml:space="preserve"><value>Etkin</value></data>
+  <data name="BackgroundStatusFallback" xml:space="preserve"><value>Yedek</value></data>
+  <data name="Font" xml:space="preserve"><value>Yazı tipi</value></data>
+  <data name="Language" xml:space="preserve"><value>Dil</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>Sistemi izle</value></data>
+  <data name="DailyTargetMinutes" xml:space="preserve"><value>Dakika cinsinden günlük hedef</value></data>
+  <data name="OpenSourceHelp" xml:space="preserve"><value>Rodel Timer kaynak kodunu GitHub'da aç</value></data>
+  <data name="ThemeDescription" xml:space="preserve"><value>Uygulamanın görünümünü seçin</value></data>
+  <data name="LanguageDescription" xml:space="preserve"><value>Görüntüleme dilini ayarlayın</value></data>
+  <data name="FontDescription" xml:space="preserve"><value>Uygulama genelinde kullanılan yazı tipini seçin</value></data>
+  <data name="DailyTargetDescription" xml:space="preserve"><value>Dakika cinsinden günlük odaklanma hedefiniz</value></data>
+  <data name="Layout" xml:space="preserve"><value>Düzen</value></data>
+  <data name="LayoutDescription" xml:space="preserve"><value>Klasör ve geçmiş listelerinin nereden açılacağını seçin</value></data>
+  <data name="LayoutFlyout" xml:space="preserve"><value>Başlık çubuğu açılır pencereleri</value></data>
+  <data name="LayoutSidePanel" xml:space="preserve"><value>Alt bilgi yan panelleri</value></data>
+  <data name="ClockAnimation" xml:space="preserve"><value>Kayan saat</value></data>
+  <data name="ClockAnimationDescription" xml:space="preserve"><value>Zaman değiştikçe rakamları kaydırın; sabit bir saat için kapatın</value></data>
+  <data name="OpenOnGitHub" xml:space="preserve"><value>GitHub'da aç</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Yenilikler</value></data>
+  <data name="WhatsNewBody" xml:space="preserve"><value>Performans iyileştirmeleri.</value></data>
+  <data name="Save" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="Cancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="Delete" xml:space="preserve"><value>Sil</value></data>
+  <data name="Done" xml:space="preserve"><value>Bitti</value></data>
+  <data name="Retry" xml:space="preserve"><value>Yeniden dene</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Değişiklikleriniz kaydedilemedi.</value></data>
+  <data name="MigrationWarnings" xml:space="preserve"><value>İncelenmesi gereken {0} geçiş uyarısı var.</value></data>
+  <data name="MigrationWarningsTitle" xml:space="preserve"><value>Geçiş uyarıları</value></data>
+  <data name="HistoryItemAccessibleDescription" xml:space="preserve"><value>{0}, süre {1}, kayıt zamanı {2}</value></data>
+  <data name="SelectedIconStatus" xml:space="preserve"><value>Seçili simge</value></data>
+  <data name="FolderIconActivity" xml:space="preserve"><value>Etkinlik</value></data>
+  <data name="FolderIconAirplay" xml:space="preserve"><value>AirPlay</value></data>
+  <data name="FolderIconAlertTriangle" xml:space="preserve"><value>Uyarı</value></data>
+  <data name="FolderIconAnchor" xml:space="preserve"><value>Çapa</value></data>
+  <data name="FolderIconAperture" xml:space="preserve"><value>Diyafram</value></data>
+  <data name="FolderIconArchive" xml:space="preserve"><value>Arşiv</value></data>
+  <data name="FolderIconAward" xml:space="preserve"><value>Ödül</value></data>
+  <data name="FolderIconBarChart" xml:space="preserve"><value>Çubuk grafik</value></data>
+  <data name="FolderIconBarChart2" xml:space="preserve"><value>Çubuk grafik (yatay)</value></data>
+  <data name="FolderIconBattery" xml:space="preserve"><value>Pil</value></data>
+  <data name="FolderIconBluetooth" xml:space="preserve"><value>Bluetooth</value></data>
+  <data name="FolderIconBook" xml:space="preserve"><value>Kitap</value></data>
+  <data name="FolderIconBookmark" xml:space="preserve"><value>Yer imi</value></data>
+  <data name="FolderIconBox" xml:space="preserve"><value>Kutu</value></data>
+  <data name="FolderIconBriefcase" xml:space="preserve"><value>Evrak çantası</value></data>
+  <data name="FolderIconCalendar" xml:space="preserve"><value>Takvim</value></data>
+  <data name="FolderIconCamera" xml:space="preserve"><value>Kamera</value></data>
+  <data name="FolderIconCast" xml:space="preserve"><value>Yansıtma</value></data>
+  <data name="FolderIconChrome" xml:space="preserve"><value>Tarayıcı</value></data>
+  <data name="FolderIconClipboard" xml:space="preserve"><value>Pano</value></data>
+  <data name="FolderIconClock" xml:space="preserve"><value>Saat</value></data>
+  <data name="FolderIconCloud" xml:space="preserve"><value>Bulut</value></data>
+  <data name="FolderIconCode" xml:space="preserve"><value>Kod</value></data>
+  <data name="FolderIconCoffee" xml:space="preserve"><value>Kahve</value></data>
+  <data name="FolderIconCpu" xml:space="preserve"><value>İşlemci</value></data>
+  <data name="FolderIconCreditCard" xml:space="preserve"><value>Kredi kartı</value></data>
+  <data name="FolderIconDisc" xml:space="preserve"><value>Disk</value></data>
+  <data name="FolderIconEdit" xml:space="preserve"><value>Düzenle</value></data>
+  <data name="FolderIconEye" xml:space="preserve"><value>Göz</value></data>
+  <data name="FolderIconFacebook" xml:space="preserve"><value>Topluluk</value></data>
+  <data name="FolderIconFeather" xml:space="preserve"><value>Tüy</value></data>
+  <data name="FolderIconFigma" xml:space="preserve"><value>Tasarım</value></data>
+  <data name="FolderIconFile" xml:space="preserve"><value>Dosya</value></data>
+  <data name="FolderIconFolder" xml:space="preserve"><value>Klasör</value></data>
+  <data name="FolderIconFramer" xml:space="preserve"><value>Çerçeve</value></data>
+  <data name="FolderIconGift" xml:space="preserve"><value>Hediye</value></data>
+  <data name="FolderIconHome" xml:space="preserve"><value>Ev</value></data>
+  <data name="FolderIconImage" xml:space="preserve"><value>Görüntü</value></data>
+  <data name="FolderIconInbox" xml:space="preserve"><value>Gelen kutusu</value></data>
+  <data name="FolderIconInfo" xml:space="preserve"><value>Bilgi</value></data>
+</root>

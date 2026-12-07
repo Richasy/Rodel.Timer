@@ -101,9 +101,6 @@
   <data name="Font" xml:space="preserve"><value>Font</value></data>
   <data name="Language" xml:space="preserve"><value>Language</value></data>
   <data name="LanguageSystem" xml:space="preserve"><value>Follow system</value></data>
-  <data name="LanguageEnglish" xml:space="preserve"><value>English</value></data>
-  <data name="LanguageChinese" xml:space="preserve"><value>Simplified Chinese</value></data>
-  <data name="LanguageTraditionalChinese" xml:space="preserve"><value>Traditional Chinese</value></data>
   <data name="DailyTargetMinutes" xml:space="preserve"><value>Daily target in minutes</value></data>
   <data name="OpenSourceHelp" xml:space="preserve"><value>Open the Rodel Timer source code on GitHub</value></data>
   <data name="ThemeDescription" xml:space="preserve"><value>Choose how the app looks</value></data>

@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 namespace Rodel.Timer.Core.Migration;
 
 internal sealed class LegacyFolderData

@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Migration;
 
 namespace Rodel.Timer.Core.Tests.TestSupport;

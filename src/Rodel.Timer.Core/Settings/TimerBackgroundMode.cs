@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 namespace Rodel.Timer.Core.Settings;
 
 /// <summary>The persisted window-background preference, independent of the light/dark theme preference.</summary>

@@ -101,9 +101,6 @@
   <data name="Font" xml:space="preserve"><value>字型</value></data>
   <data name="Language" xml:space="preserve"><value>語言</value></data>
   <data name="LanguageSystem" xml:space="preserve"><value>跟隨系統</value></data>
-  <data name="LanguageEnglish" xml:space="preserve"><value>英語</value></data>
-  <data name="LanguageChinese" xml:space="preserve"><value>簡體中文</value></data>
-  <data name="LanguageTraditionalChinese" xml:space="preserve"><value>繁體中文</value></data>
   <data name="DailyTargetMinutes" xml:space="preserve"><value>每日目標分鐘數</value></data>
   <data name="OpenSourceHelp" xml:space="preserve"><value>在 GitHub 上開啟 Rodel Timer 的原始碼</value></data>
   <data name="ThemeDescription" xml:space="preserve"><value>選擇應用的外觀</value></data>

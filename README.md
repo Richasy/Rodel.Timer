@@ -7,7 +7,7 @@
 **A focused, forward‑counting timer for Windows — rebuilt on [Sprout](https://github.com/Richasy/Sprout) with Fluent Design.**
 
 [![Platform](https://img.shields.io/badge/Windows-10%20(19041)%2B-0078D6?logo=windows&logoColor=white)](#-build--run)
-[![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](#-build--run)
+[![.NET](https://img.shields.io/badge/.NET-11-512BD4?logo=dotnet&logoColor=white)](#-build--run)
 [![NativeAOT](https://img.shields.io/badge/NativeAOT-single%20binary-2ea44f)](#-build--run)
 [![UI](https://img.shields.io/badge/UI-Sprout-1f6feb)](https://github.com/Richasy/Sprout)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -53,10 +53,9 @@ as a single **NativeAOT** binary.
 - ⏱️ **Count‑up timing** — deterministic and monotonic, with no pause state; time only moves forward.
 - 🗂️ **Folders & history** — group sessions into folders and browse a per‑folder history, right from the title bar.
 - 🎯 **Daily target** — set a daily focus goal in minutes and watch *Today's focus* climb toward it.
-- 🎨 **Themes & materials** — System / Light / Dark, and five window canvases (Mica, Mica Alt, Acrylic, Acrylic Thin,
-  Liquid Glass Wallpaper).
+- 🎨 **Themes & materials** — System / Light / Dark, and four window backdrops (Mica, Mica Alt, Acrylic, Acrylic Thin).
 - 🔤 **Fonts** — pick any installed font for the whole app.
-- 🌐 **Live localization** — English and Chinese (Simplified & Traditional), switched instantly with no restart.
+- 🌐 **Live localization & RTL** — 15 languages (including right-to-left Arabic), switched instantly with no restart.
 - 🪟 **Compact overlay** — collapse to a small, always‑on‑top timer while you work.
 - ♿ **Accessible by design** — stable UI Automation ids, accessible names and descriptions, keyboard access keys, and
   transactional screen‑reader announcements.
@@ -131,19 +130,19 @@ tests/
 > **Just want to use the app?** Install it free from the
 > **[Microsoft Store](https://apps.microsoft.com/detail/9N71W9G714RK)** — no build required.
 
-With feed access configured, build with the **.NET 10 SDK** on Windows 10 (19041)+:
+With feed access configured, build with the **.NET 11 SDK** on Windows 10 (19041)+:
 
 ```pwsh
-dotnet build   Rodel.Timer.slnx
-dotnet test    Rodel.Timer.slnx
+dotnet build   Rodel.Timer.slnx -c Release
+dotnet test    --solution Rodel.Timer.slnx -c Release --no-build
 dotnet publish src\Rodel.Timer\Rodel.Timer.csproj -c Release -r win-x64
 ```
 
 `dotnet publish` emits the NativeAOT executable and a signed MSIX package under
 `artifacts/bin/Rodel.Timer/Release/.../publish`.
 
-See [code style](docs/code-style.md) and the [Sprout upgrade review](docs/sprout-upgrade-review.md) for authoring
-conventions, compatibility decisions, and validation limits.
+See [architecture](docs/ARCHITECTURE.md), [engineering guide](AGENTS.md), and [test guidelines](tests/GUIDELINES.md)
+for module boundaries, Sprout conventions, and validation gates.
 
 For a Microsoft Store upload, place the product's `Package.StoreAssociation.xml` beside
 `src\Rodel.Timer\Rodel.Timer.csproj` (the association file is ignored by Git), then run:

@@ -1,7 +1,8 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Bootstrap;
 using Rodel.Timer.Core.Folders;
 using Rodel.Timer.Core.History;
-using Rodel.Timer.Core.Settings;
 using Rodel.Timer.Core.Workspace;
 using Rodel.Timer.Tests.TestSupport;
 
@@ -132,12 +133,27 @@ public sealed class TimerAppStoreSnapshotTests
         Assert.IsTrue(hasValue);
     }
 
+    /// <summary>Renaming a folder must emit a new snapshot reference while preserving every folder GUID key and selection.</summary>
     [TestMethod]
-    public void Preferences_ReflectTheLoadedWorkspace()
+    public void RenamingFolder_PreservesGuidKeysUnrelatedRowsAndSelection()
     {
         using var harness = new TimerStoreHarness();
         harness.LoadToReady();
 
-        Assert.AreEqual(TimerPreferences.Default.Language, harness.Store.Preferences.Language);
+        IReadOnlyList<TimerFolder> before = harness.Store.Folders;
+        Guid[] keysBefore = before.Select(static f => f.Id).OrderBy(static id => id).ToArray();
+        TimerFolder otherBefore = before.Single(static f => f.Id == TimerStoreHarness.FolderBId);
+
+        harness.Store.UpdateFolder(TimerStoreHarness.FolderAId, "Deep Work", TimerFolderIcon.Coffee);
+
+        IReadOnlyList<TimerFolder> after = harness.Store.Folders;
+        Assert.AreNotSame(before, after);
+        CollectionAssert.AreEqual(keysBefore, after.Select(static f => f.Id).OrderBy(static id => id).ToArray());
+        TimerFolder renamed = after.Single(static f => f.Id == TimerStoreHarness.FolderAId);
+        Assert.AreEqual("Deep Work", renamed.Name);
+        Assert.AreEqual(TimerFolderIcon.Coffee, renamed.Icon);
+        TimerFolder otherAfter = after.Single(static f => f.Id == TimerStoreHarness.FolderBId);
+        Assert.AreEqual(otherBefore, otherAfter);
+        Assert.AreEqual(TimerStoreHarness.FolderAId, harness.Store.SelectedFolder.Id);
     }
 }

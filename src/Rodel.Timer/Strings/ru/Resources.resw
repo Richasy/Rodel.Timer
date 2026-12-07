@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="AppName" xml:space="preserve"><value>Рабочий таймер</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Минималистичный прямой таймер для Windows</value></data>
+  <data name="PreparingData" xml:space="preserve"><value>Подготовка данных таймера…</value></data>
+  <data name="DataLoadErrorTitle" xml:space="preserve"><value>Не удалось загрузить данные приложения «Рабочий таймер»</value></data>
+  <data name="Folders" xml:space="preserve"><value>Папки</value></data>
+  <data name="FoldersHelp" xml:space="preserve"><value>Открыть папки таймера</value></data>
+  <data name="FoldersFlyoutSubtitle" xml:space="preserve"><value>Выберите папку для этого сеанса</value></data>
+  <data name="History" xml:space="preserve"><value>История</value></data>
+  <data name="HistoryHelp" xml:space="preserve"><value>Открыть историю таймера для текущей папки</value></data>
+  <data name="HistoryFlyoutSubtitle" xml:space="preserve"><value>{0} · сеансов: {1}</value></data>
+  <data name="HistoryFlyoutSubtitleOne" xml:space="preserve"><value>{0} · {1} сеанс</value></data>
+  <data name="Settings" xml:space="preserve"><value>Параметры</value></data>
+  <data name="SettingsHelp" xml:space="preserve"><value>Тема, фон, шрифт, язык и дневная цель</value></data>
+  <data name="SessionTitle" xml:space="preserve"><value>Название сеанса</value></data>
+  <data name="SessionTitlePlaceholder" xml:space="preserve"><value>Над чем вы работаете?</value></data>
+  <data name="SessionTitleHelp" xml:space="preserve"><value>Название, сохраняемое вместе с этим сеансом таймера</value></data>
+  <data name="UntitledSession" xml:space="preserve"><value>Без названия</value></data>
+  <data name="StartTimer" xml:space="preserve"><value>Запустить таймер</value></data>
+  <data name="StartTimerHelp" xml:space="preserve"><value>Начать отсчёт времени для текущего сеанса</value></data>
+  <data name="StopTimer" xml:space="preserve"><value>Остановить таймер</value></data>
+  <data name="StopTimerHelp" xml:space="preserve"><value>Остановить отсчёт и добавить завершённый сеанс в историю</value></data>
+  <data name="TimerReady" xml:space="preserve"><value>Готов</value></data>
+  <data name="TimerRunning" xml:space="preserve"><value>Идёт отсчёт</value></data>
+  <data name="TimerStartedAnnouncement" xml:space="preserve"><value>Таймер запущен.</value></data>
+  <data name="TimerStoppedAnnouncement" xml:space="preserve"><value>Таймер остановлен на отметке {0}.</value></data>
+  <data name="HistoryAddedAnnouncement" xml:space="preserve"><value>Сеанс добавлен в историю.</value></data>
+  <data name="CurrentFolder" xml:space="preserve"><value>Текущая папка</value></data>
+  <data name="Today" xml:space="preserve"><value>Сегодня</value></data>
+  <data name="DailyTarget" xml:space="preserve"><value>Дневная цель</value></data>
+  <data name="TodayTotal" xml:space="preserve"><value>Итого за сегодня</value></data>
+  <data name="TodaysFocus" xml:space="preserve"><value>Фокус сегодня</value></data>
+  <data name="MinutesUnit" xml:space="preserve"><value>мин</value></data>
+  <data name="CompactOverlay" xml:space="preserve"><value>Компактный режим</value></data>
+  <data name="ExitCompactOverlay" xml:space="preserve"><value>Выйти из компактного режима</value></data>
+  <data name="CompactOverlayHelp" xml:space="preserve"><value>Показывать только основные элементы таймера в небольшом окне поверх остальных</value></data>
+  <data name="PinWindow" xml:space="preserve"><value>Закрепить окно</value></data>
+  <data name="PinWindowHelp" xml:space="preserve"><value>Удерживать полное окно таймера поверх других окон с возможностью изменения размера</value></data>
+  <data name="UnpinWindow" xml:space="preserve"><value>Открепить окно</value></data>
+  <data name="UnpinWindowHelp" xml:space="preserve"><value>Перестать удерживать окно поверх других и вернуть компактный режим и разворачивание</value></data>
+  <data name="AddFolder" xml:space="preserve"><value>Добавить папку</value></data>
+  <data name="AddFolderHelp" xml:space="preserve"><value>Создать папку для организации сеансов таймера</value></data>
+  <data name="EditFolder" xml:space="preserve"><value>Изменить папку</value></data>
+  <data name="EditHistory" xml:space="preserve"><value>Изменить</value></data>
+  <data name="HistoryDetails" xml:space="preserve"><value>Сведения о сеансе</value></data>
+  <data name="RecordedAt" xml:space="preserve"><value>Записано</value></data>
+  <data name="Comment" xml:space="preserve"><value>Комментарий</value></data>
+  <data name="CommentPlaceholder" xml:space="preserve"><value>Добавьте заметку (необязательно)</value></data>
+  <data name="DeleteFolder" xml:space="preserve"><value>Удалить папку</value></data>
+  <data name="FolderName" xml:space="preserve"><value>Имя папки</value></data>
+  <data name="FolderNamePlaceholder" xml:space="preserve"><value>Назовите эту папку</value></data>
+  <data name="ChooseIcon" xml:space="preserve"><value>Выберите значок</value></data>
+  <data name="DefaultFolder" xml:space="preserve"><value>По умолчанию</value></data>
+  <data name="DeleteFolderTitle" xml:space="preserve"><value>Удалить папку?</value></data>
+  <data name="DeleteFolderMessage" xml:space="preserve"><value>Вся история таймера в этой папке также будет удалена. Это действие нельзя отменить.</value></data>
+  <data name="LastFolderError" xml:space="preserve"><value>Необходима хотя бы одна папка таймера.</value></data>
+  <data name="FolderAddedAnnouncement" xml:space="preserve"><value>Папка добавлена.</value></data>
+  <data name="FolderUpdatedAnnouncement" xml:space="preserve"><value>Папка обновлена.</value></data>
+  <data name="FolderDeletedAnnouncement" xml:space="preserve"><value>Папка удалена.</value></data>
+  <data name="NoHistory" xml:space="preserve"><value>В этой папке пока нет сеансов.</value></data>
+  <data name="MoveHistory" xml:space="preserve"><value>Переместить сеанс</value></data>
+  <data name="MoveToFolder" xml:space="preserve"><value>Переместить в папку</value></data>
+  <data name="DeleteHistory" xml:space="preserve"><value>Удалить сеанс</value></data>
+  <data name="DeleteHistoryTitle" xml:space="preserve"><value>Удалить этот сеанс?</value></data>
+  <data name="DeleteHistoryMessage" xml:space="preserve"><value>Эта запись истории таймера будет удалена безвозвратно.</value></data>
+  <data name="HistoryMovedAnnouncement" xml:space="preserve"><value>Сеанс перемещён.</value></data>
+  <data name="HistoryUpdatedAnnouncement" xml:space="preserve"><value>Сеанс обновлён.</value></data>
+  <data name="HistoryDeletedAnnouncement" xml:space="preserve"><value>Сеанс удалён.</value></data>
+  <data name="Duration" xml:space="preserve"><value>Длительность</value></data>
+  <data name="Created" xml:space="preserve"><value>Создано</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Дополнительные действия для «{0}»</value></data>
+  <data name="FolderRowHelp" xml:space="preserve"><value>Выберите эту папку; откройте контекстное меню для изменения и удаления</value></data>
+  <data name="HistoryRowHelp" xml:space="preserve"><value>Откройте контекстное меню для перемещения и удаления</value></data>
+  <data name="Theme" xml:space="preserve"><value>Тема</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Как в системе</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Светлая</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Тёмная</value></data>
+  <data name="Appearance" xml:space="preserve"><value>Оформление</value></data>
+  <data name="Focus" xml:space="preserve"><value>Фокус</value></data>
+  <data name="Regional" xml:space="preserve"><value>Регион</value></data>
+  <data name="About" xml:space="preserve"><value>О приложении</value></data>
+  <data name="WindowBackground" xml:space="preserve"><value>Фон окна</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>Выберите материал фона окна; при недоступности эффекта используется непрозрачный фон темы</value></data>
+  <data name="BackgroundMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusMica" xml:space="preserve"><value>Mica</value></data>
+  <data name="BackgroundStatusMicaAlt" xml:space="preserve"><value>Mica Alt</value></data>
+  <data name="BackgroundStatusAcrylic" xml:space="preserve"><value>Acrylic</value></data>
+  <data name="BackgroundStatusAcrylicThin" xml:space="preserve"><value>Acrylic Thin</value></data>
+  <data name="BackgroundStatusActive" xml:space="preserve"><value>Активен</value></data>
+  <data name="BackgroundStatusFallback" xml:space="preserve"><value>Резервный</value></data>
+  <data name="Font" xml:space="preserve"><value>Шрифт</value></data>
+  <data name="Language" xml:space="preserve"><value>Язык</value></data>
+  <data name="LanguageSystem" xml:space="preserve"><value>Как в системе</value></data>
+  <data name="DailyTargetMinutes" xml:space="preserve"><value>Дневная цель в минутах</value></data>
+  <data name="OpenSourceHelp" xml:space="preserve"><value>Открыть исходный код Rodel Timer на GitHub</value></data>
+  <data name="ThemeDescription" xml:space="preserve"><value>Выберите оформление приложения</value></data>
+  <data name="LanguageDescription" xml:space="preserve"><value>Выберите язык интерфейса</value></data>
+  <data name="FontDescription" xml:space="preserve"><value>Выберите шрифт, используемый в приложении</value></data>
+  <data name="DailyTargetDescription" xml:space="preserve"><value>Ваша ежедневная цель фокуса в минутах</value></data>
+  <data name="Layout" xml:space="preserve"><value>Макет</value></data>
+  <data name="LayoutDescription" xml:space="preserve"><value>Выберите, откуда открываются списки папок и истории</value></data>
+  <data name="LayoutFlyout" xml:space="preserve"><value>Всплывающие окна в заголовке</value></data>
+  <data name="LayoutSidePanel" xml:space="preserve"><value>Боковые панели внизу</value></data>
+  <data name="ClockAnimation" xml:space="preserve"><value>Прокрутка цифр</value></data>
+  <data name="ClockAnimationDescription" xml:space="preserve"><value>Прокручивать цифры при изменении времени; отключите для статичных часов</value></data>
+  <data name="OpenOnGitHub" xml:space="preserve"><value>Открыть на GitHub</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Что нового</value></data>
+  <data name="WhatsNewBody" xml:space="preserve"><value>Улучшения производительности.</value></data>
+  <data name="Save" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Delete" xml:space="preserve"><value>Удалить</value></data>
+  <data name="Done" xml:space="preserve"><value>Готово</value></data>
+  <data name="Retry" xml:space="preserve"><value>Повторить</value></data>
+  <data name="SaveFailed" xml:space="preserve"><value>Не удалось сохранить изменения.</value></data>
+  <data name="MigrationWarnings" xml:space="preserve"><value>Предупреждений миграции, требующих проверки: {0}.</value></data>
+  <data name="MigrationWarningsTitle" xml:space="preserve"><value>Предупреждения миграции</value></data>
+  <data name="HistoryItemAccessibleDescription" xml:space="preserve"><value>{0}, длительность {1}, записано {2}</value></data>
+  <data name="SelectedIconStatus" xml:space="preserve"><value>Выбранный значок</value></data>
+  <data name="FolderIconActivity" xml:space="preserve"><value>Активность</value></data>
+  <data name="FolderIconAirplay" xml:space="preserve"><value>AirPlay</value></data>
+  <data name="FolderIconAlertTriangle" xml:space="preserve"><value>Предупреждение</value></data>
+  <data name="FolderIconAnchor" xml:space="preserve"><value>Якорь</value></data>
+  <data name="FolderIconAperture" xml:space="preserve"><value>Диафрагма</value></data>
+  <data name="FolderIconArchive" xml:space="preserve"><value>Архив</value></data>
+  <data name="FolderIconAward" xml:space="preserve"><value>Награда</value></data>
+  <data name="FolderIconBarChart" xml:space="preserve"><value>Столбчатая диаграмма</value></data>
+  <data name="FolderIconBarChart2" xml:space="preserve"><value>Горизонтальная диаграмма</value></data>
+  <data name="FolderIconBattery" xml:space="preserve"><value>Батарея</value></data>
+  <data name="FolderIconBluetooth" xml:space="preserve"><value>Bluetooth</value></data>
+  <data name="FolderIconBook" xml:space="preserve"><value>Книга</value></data>
+  <data name="FolderIconBookmark" xml:space="preserve"><value>Закладка</value></data>
+  <data name="FolderIconBox" xml:space="preserve"><value>Коробка</value></data>
+  <data name="FolderIconBriefcase" xml:space="preserve"><value>Портфель</value></data>
+  <data name="FolderIconCalendar" xml:space="preserve"><value>Календарь</value></data>
+  <data name="FolderIconCamera" xml:space="preserve"><value>Камера</value></data>
+  <data name="FolderIconCast" xml:space="preserve"><value>Трансляция</value></data>
+  <data name="FolderIconChrome" xml:space="preserve"><value>Браузер</value></data>
+  <data name="FolderIconClipboard" xml:space="preserve"><value>Буфер обмена</value></data>
+  <data name="FolderIconClock" xml:space="preserve"><value>Часы</value></data>
+  <data name="FolderIconCloud" xml:space="preserve"><value>Облако</value></data>
+  <data name="FolderIconCode" xml:space="preserve"><value>Код</value></data>
+  <data name="FolderIconCoffee" xml:space="preserve"><value>Кофе</value></data>
+  <data name="FolderIconCpu" xml:space="preserve"><value>Процессор</value></data>
+  <data name="FolderIconCreditCard" xml:space="preserve"><value>Банковская карта</value></data>
+  <data name="FolderIconDisc" xml:space="preserve"><value>Диск</value></data>
+  <data name="FolderIconEdit" xml:space="preserve"><value>Редактирование</value></data>
+  <data name="FolderIconEye" xml:space="preserve"><value>Глаз</value></data>
+  <data name="FolderIconFacebook" xml:space="preserve"><value>Сообщество</value></data>
+  <data name="FolderIconFeather" xml:space="preserve"><value>Перо</value></data>
+  <data name="FolderIconFigma" xml:space="preserve"><value>Дизайн</value></data>
+  <data name="FolderIconFile" xml:space="preserve"><value>Файл</value></data>
+  <data name="FolderIconFolder" xml:space="preserve"><value>Папка</value></data>
+  <data name="FolderIconFramer" xml:space="preserve"><value>Рамка</value></data>
+  <data name="FolderIconGift" xml:space="preserve"><value>Подарок</value></data>
+  <data name="FolderIconHome" xml:space="preserve"><value>Главная</value></data>
+  <data name="FolderIconImage" xml:space="preserve"><value>Изображение</value></data>
+  <data name="FolderIconInbox" xml:space="preserve"><value>Входящие</value></data>
+  <data name="FolderIconInfo" xml:space="preserve"><value>Сведения</value></data>
+</root>

@@ -1,8 +1,9 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Core.Folders;
 using Rodel.Timer.Core.History;
 using Rodel.Timer.Presentation;
 
-using Sprout;
 using Sprout.Controls;
 using Sprout.Graphics;
 using Sprout.Input;
@@ -30,11 +31,11 @@ public sealed class RowContextProjectionTests
         Guid secondId = Guid.ParseExact("22222222222222222222222222222222", "N");
         FolderRowData[] rows =
         [
-            new(new TimerFolder(firstId, "Focus", DateTimeOffset.UnixEpoch, TimerFolderIcon.Folder), true, 0),
-            new(new TimerFolder(secondId, "Reading", DateTimeOffset.UnixEpoch, TimerFolderIcon.Book), false, 0),
+            new(new TimerFolder(firstId, "Focus", DateTimeOffset.UnixEpoch, TimerFolderIcon.Folder), true),
+            new(new TimerFolder(secondId, "Reading", DateTimeOffset.UnixEpoch, TimerFolderIcon.Book), false),
         ];
         var builds = 0;
-        using ItemsView mounted = Mount(TimerRowListFactory.Folders(
+        using ItemsView mounted = Mount(FolderItems.Create(
             rows,
             static _ => Rectangle(Primary, new Size(300f, 64f)),
             new StackLayout { ItemExtent = 72f, Spacing = 4f },
@@ -82,27 +83,29 @@ public sealed class RowContextProjectionTests
     {
         Guid folderId = Guid.ParseExact("11111111111111111111111111111111", "N");
         Guid entryId = Guid.ParseExact("aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "N");
-        HistoryRowData[] rows =
+        TimerEntry[] entries =
         [
-            new(new TimerEntry(entryId, folderId, "Deep work", 300, DateTimeOffset.UnixEpoch), 0),
+            new(entryId, folderId, "Deep work", 300, DateTimeOffset.UnixEpoch),
         ];
         bool canMove = false;
-        using ItemsView mounted = Mount(TimerRowListFactory.History(
-            rows,
+        int invokedIndex = -1;
+        using ItemsView mounted = Mount(HistoryItems.Create(
+            entries,
             static _ => Rectangle(Primary, new Size(300f, 72f)),
             new StackLayout { ItemExtent = 76f, Spacing = 4f },
-            data => new AutomationInfo
+            static entry => new AutomationInfo
             {
-                AutomationId = TimerAutomationIds.HistoryItem(data.Entry.Id),
+                AutomationId = TimerAutomationIds.HistoryItem(entry.Id),
                 HelpText = "Open the context menu for Move and Delete",
             },
-            data => new MenuFlyout(
+            entry => new MenuFlyout(
                 new MenuFlyoutItem("Move") { IsEnabled = canMove },
                 new MenuFlyoutItem("Delete"))
                 .Automation(new AutomationInfo
                 {
-                    AutomationId = TimerAutomationIds.HistoryMenu(data.Entry.Id),
-                })));
+                    AutomationId = TimerAutomationIds.HistoryMenu(entry.Id),
+                }),
+            index => invokedIndex = index));
 
         SemanticsNode listNode = FindRole(mounted.Semantics!, SemanticsRole.List)!;
         SemanticsNode item = listNode.Children.Single(static node => node.Role == SemanticsRole.ListItem);
@@ -112,7 +115,12 @@ public sealed class RowContextProjectionTests
         Assert.IsFalse(item.SupportsSelectionItem);
         Assert.AreEqual(TimerAutomationIds.HistoryItem(entryId), item.AutomationId);
         Assert.IsTrue(interaction.Focusable);
+        Assert.IsNotNull(item.Invoked);
         Assert.IsNotNull(interaction.ContextFlyout);
+
+        item.Invoked();
+        Assert.AreEqual(0, invokedIndex);
+        Assert.IsFalse(item.SupportsSelectionItem);
 
         var first = (MenuFlyout?)interaction.ContextFlyout();
         Assert.IsNotNull(first);
@@ -122,6 +130,30 @@ public sealed class RowContextProjectionTests
         Assert.IsNotNull(second);
         Assert.AreNotSame(first, second);
         Assert.IsTrue(((MenuFlyoutItem)second.Items[0]).IsEnabled);
+    }
+
+    /// <summary>Moving selection across projected folder rows must preserve order and change only the two affected rows.</summary>
+    [TestMethod]
+    public void FolderProjection_SelectionMoveChangesOnlyTwoRows()
+    {
+        Guid a = Guid.ParseExact("11111111111111111111111111111111", "N");
+        Guid b = Guid.ParseExact("22222222222222222222222222222222", "N");
+        Guid c = Guid.ParseExact("33333333333333333333333333333333", "N");
+        TimerFolder[] folders =
+        [
+            new(a, "Focus", DateTimeOffset.UnixEpoch, TimerFolderIcon.Book),
+            new(b, "Reading", DateTimeOffset.UnixEpoch, TimerFolderIcon.Folder),
+            new(c, "Work", DateTimeOffset.UnixEpoch, TimerFolderIcon.Clock),
+        ];
+
+        IReadOnlyList<FolderRowData> before = FolderRowProjector.Project(folders, a);
+        IReadOnlyList<FolderRowData> after = FolderRowProjector.Project(folders, b);
+
+        Assert.AreNotEqual(before[0], after[0]);
+        Assert.AreNotEqual(before[1], after[1]);
+        Assert.AreEqual(before[2], after[2]);
+        Assert.IsTrue(after[1].IsSelected);
+        Assert.IsFalse(after[0].IsSelected);
     }
 
     private static ItemsView Mount(ItemsView view)

@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetFramework>net11.0-windows10.0.19041.0</TargetFramework>
     <IsTestProject>true</IsTestProject>
     <RootNamespace>Rodel.Timer.Tests</RootNamespace>
   </PropertyGroup>
@@ -18,8 +18,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="..\..\src\Rodel.Timer\Strings\en-US\Resources.resw" Link="Strings\en-US\Resources.resw" CopyToOutputDirectory="PreserveNewest" />
-    <None Include="..\..\src\Rodel.Timer\Strings\zh-CN\Resources.resw" Link="Strings\zh-CN\Resources.resw" CopyToOutputDirectory="PreserveNewest" />
-    <None Include="..\..\src\Rodel.Timer\Strings\zh-Hant\Resources.resw" Link="Strings\zh-Hant\Resources.resw" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="..\Shared\ManualTimeProvider.cs" Link="TestSupport\ManualTimeProvider.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\src\Rodel.Timer\Strings\**\Resources.resw" Link="Strings\%(RecursiveDir)Resources.resw" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

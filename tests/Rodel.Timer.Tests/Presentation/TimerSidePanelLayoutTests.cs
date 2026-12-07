@@ -1,3 +1,5 @@
+// Copyright (c) Richasy. All rights reserved.
+
 using Rodel.Timer.Presentation;
 
 namespace Rodel.Timer.Tests.Presentation;
@@ -83,5 +85,15 @@ public sealed class TimerSidePanelLayoutTests
 
         Assert.AreEqual(0f, layout.Width);
         Assert.AreEqual(0f, layout.Height);
+    }
+
+    /// <summary>In RTL layouts, logical leading (Folders) docks to physical Right and trailing (History) docks to physical Left.</summary>
+    [TestMethod]
+    public void ResolvePhysicalSide_MirrorsLogicalEdgesInRightToLeft()
+    {
+        Assert.AreEqual(TimerSidePanelSide.Left, TimerSidePanelLayoutResolver.ResolvePhysicalSide(TimerSidePanelSide.Left, isRightToLeft: false));
+        Assert.AreEqual(TimerSidePanelSide.Right, TimerSidePanelLayoutResolver.ResolvePhysicalSide(TimerSidePanelSide.Right, isRightToLeft: false));
+        Assert.AreEqual(TimerSidePanelSide.Right, TimerSidePanelLayoutResolver.ResolvePhysicalSide(TimerSidePanelSide.Left, isRightToLeft: true));
+        Assert.AreEqual(TimerSidePanelSide.Left, TimerSidePanelLayoutResolver.ResolvePhysicalSide(TimerSidePanelSide.Right, isRightToLeft: true));
     }
 }
