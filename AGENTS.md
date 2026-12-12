@@ -35,5 +35,10 @@ dotnet publish src\Rodel.Timer\Rodel.Timer.csproj -c Release -r win-x64
 
 - Follow [tests/GUIDELINES.md](tests/GUIDELINES.md) before adding or modifying tests. Never add hand-authored fake UIA trees, constant assertions, or duplicate coverage.
 - Run real window UIA and screenshot verification in an isolated Hyper-V VM via `sprout-devtools` (pool `default`) — never launch interactive UI automation directly against the host desktop or touch real user timer data.
+- **Text-only fast path**: prose-only Markdown edits require link/diff review and `git diff --check` (no builds or tests).
+
+## Workflow & Worktree Discipline
+
+- Use the matching `eng-core` workflow (`quick-change`, `legacy-migration`, or `long-horizon-autonomous`) with transient manifests/handoffs under locally excluded `.copilot-work/`; pair `rodel-ui-craft` with [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and this repo's `SPROUT074` / `<= 5`-param rules (plus `sprout-devtools` VM pool `default`) for Sprout UI changes.
 - Keep documentation focused on current contracts; do not commit historical session logs or temporary artifacts.
-- Do not merge to `main` until human behavior review is complete.
+- Keep the primary `main` checkout clean for integration, develop features in a branch or worktree, and do not merge to `main` until human behavior review is complete.
