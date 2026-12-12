@@ -55,9 +55,7 @@ public sealed class HistoryDialogs
             Automation = new AutomationInfo { AutomationId = TimerAutomationIds.HistoryDelete(entryId) },
         };
         return new MenuFlyout(edit, move, delete)
-        {
-            Placement = PopupPlacement.RightEdgeAlignedTop,
-        }
+            .Placement(PopupPlacement.RightEdgeAlignedTop)
             .Automation(new AutomationInfo
             {
                 Name = FormatOne(Resources.MoreActions, entry.Title),
@@ -78,16 +76,15 @@ public sealed class HistoryDialogs
         {
             string folderName = TryGetFolder(entry.FolderId, out TimerFolder folder) ? folder.Name : string.Empty;
             var content = new HistoryDetailsContent(entry, folderName);
-            var dialog = new ContentDialog
-            {
-                Title = Resources.HistoryDetails,
-                ContentComponent = () => content,
-                PrimaryButtonText = Resources.Save,
-                CloseButtonText = Resources.Cancel,
-                DefaultButton = ContentDialogButton.Primary,
-                IsPrimaryButtonEnabled = !string.IsNullOrWhiteSpace(entry.Title),
-            }.Automation(new AutomationInfo { AutomationId = "RodelTimer.HistoryDetails.Dialog" });
-            content.TitleChanged += title => dialog.IsPrimaryButtonEnabled = !string.IsNullOrWhiteSpace(title);
+            ContentDialog dialog = new ContentDialog()
+                .Title(Resources.HistoryDetails)
+                .Content(() => content)
+                .PrimaryButtonText(Resources.Save)
+                .CloseButtonText(Resources.Cancel)
+                .DefaultButton(ContentDialogButton.Primary)
+                .PrimaryButtonEnabled(!string.IsNullOrWhiteSpace(entry.Title))
+                .Automation(new AutomationInfo { AutomationId = "RodelTimer.HistoryDetails.Dialog" });
+            content.TitleChanged += title => _ = dialog.PrimaryButtonEnabled(!string.IsNullOrWhiteSpace(title));
             dialog.PrimaryButtonClick += args =>
             {
                 if (string.IsNullOrWhiteSpace(content.Title))
@@ -120,14 +117,13 @@ public sealed class HistoryDialogs
         try
         {
             var content = new MoveHistoryContent(_store.Folders, entry.FolderId);
-            var dialog = new ContentDialog
-            {
-                Title = Resources.MoveHistory,
-                ContentComponent = () => content,
-                PrimaryButtonText = Resources.Done,
-                CloseButtonText = Resources.Cancel,
-                DefaultButton = ContentDialogButton.Primary,
-            }.Automation(new AutomationInfo { AutomationId = TimerAutomationIds.MoveHistoryDialog });
+            ContentDialog dialog = new ContentDialog()
+                .Title(Resources.MoveHistory)
+                .Content(() => content)
+                .PrimaryButtonText(Resources.Done)
+                .CloseButtonText(Resources.Cancel)
+                .DefaultButton(ContentDialogButton.Primary)
+                .Automation(new AutomationInfo { AutomationId = TimerAutomationIds.MoveHistoryDialog });
 
             if (await dialog.ShowAsync(_session.Window).ConfigureAwait(true) == ContentDialogResult.Primary
                 && content.SelectedFolderId != Guid.Empty
@@ -154,14 +150,12 @@ public sealed class HistoryDialogs
 
         try
         {
-            var dialog = new ContentDialog
-            {
-                Title = Resources.DeleteHistoryTitle,
-                Content = () => Text(Resources.DeleteHistoryMessage, TimerVisuals.TextFormats.DialogBody),
-                PrimaryButtonText = Resources.Delete,
-                CloseButtonText = Resources.Cancel,
-                DefaultButton = ContentDialogButton.Close,
-            };
+            ContentDialog dialog = new ContentDialog()
+                .Title(Resources.DeleteHistoryTitle)
+                .Content(() => Text(Resources.DeleteHistoryMessage, TimerVisuals.TextFormats.DialogBody))
+                .PrimaryButtonText(Resources.Delete)
+                .CloseButtonText(Resources.Cancel)
+                .DefaultButton(ContentDialogButton.Close);
 
             if (await dialog.ShowAsync(_session.Window).ConfigureAwait(true) == ContentDialogResult.Primary)
             {

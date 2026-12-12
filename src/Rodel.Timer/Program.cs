@@ -9,6 +9,7 @@ using Rodel.Timer.Core.Settings;
 
 using Sprout;
 using Sprout.Backend.D2D;
+using Sprout.Hosting;
 
 var defaultPreferences = new TimerPreferences(
     TimerThemeMode.System,

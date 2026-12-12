@@ -53,21 +53,21 @@ public sealed class SettingsDialog
             // On an in-dialog language switch, relabel the dialog's live-settable chrome (title + close button) so the
             // whole surface follows the new language without a hide/reopen. The dialog Pane keeps a stable AutomationId
             // (below) and no explicit Name, so it is named by the live-updating Title.
-            dialog = new ContentDialog
-            {
-                Title = Resources.Settings,
-                ContentComponent = () => new SettingsControl(
+            dialog = new ContentDialog()
+                .Title(Resources.Settings)
+                .Content(() => new SettingsControl(
                     _store,
                     _preferences,
                     _fonts,
                     () =>
                     {
-                        dialog.Title = Resources.Settings;
-                        dialog.CloseButtonText = Resources.Done;
-                    }),
-                CloseButtonText = Resources.Done,
-                DefaultButton = ContentDialogButton.Close,
-            }.Automation(new AutomationInfo { AutomationId = TimerAutomationIds.SettingsDialog });
+                        _ = dialog
+                            .Title(Resources.Settings)
+                            .CloseButtonText(Resources.Done);
+                    }))
+                .CloseButtonText(Resources.Done)
+                .DefaultButton(ContentDialogButton.Close)
+                .Automation(new AutomationInfo { AutomationId = TimerAutomationIds.SettingsDialog });
             await dialog.ShowAsync(_session.Window).ConfigureAwait(true);
         }
         catch (Exception exception) when (IsDataException(exception))

@@ -50,9 +50,7 @@ public sealed class FolderDialogs
             Automation = new AutomationInfo { AutomationId = TimerAutomationIds.FolderDelete(folderId) },
         };
         return new MenuFlyout(edit, delete)
-        {
-            Placement = PopupPlacement.RightEdgeAlignedTop,
-        }
+            .Placement(PopupPlacement.RightEdgeAlignedTop)
             .Automation(new AutomationInfo
             {
                 Name = FormatOne(Resources.MoreActions, folder.Name),
@@ -71,16 +69,14 @@ public sealed class FolderDialogs
         try
         {
             var content = new FolderEditContent(string.Empty, TimerFolderIcon.Folder);
-            var dialog = new ContentDialog
-            {
-                Title = Resources.AddFolder,
-                ContentComponent = () => content,
-                PrimaryButtonText = Resources.Save,
-                CloseButtonText = Resources.Cancel,
-                DefaultButton = ContentDialogButton.Primary,
-                IsPrimaryButtonEnabled = false,
-            };
-            content.NameChanged += name => dialog.IsPrimaryButtonEnabled = !string.IsNullOrWhiteSpace(name);
+            ContentDialog dialog = new ContentDialog()
+                .Title(Resources.AddFolder)
+                .Content(() => content)
+                .PrimaryButtonText(Resources.Save)
+                .CloseButtonText(Resources.Cancel)
+                .DefaultButton(ContentDialogButton.Primary)
+                .PrimaryButtonEnabled(false);
+            content.NameChanged += name => _ = dialog.PrimaryButtonEnabled(!string.IsNullOrWhiteSpace(name));
             dialog.PrimaryButtonClick += args =>
             {
                 if (string.IsNullOrWhiteSpace(content.FolderName))
@@ -113,16 +109,14 @@ public sealed class FolderDialogs
         try
         {
             var content = new FolderEditContent(folder.Name, folder.Icon);
-            var dialog = new ContentDialog
-            {
-                Title = Resources.EditFolder,
-                ContentComponent = () => content,
-                PrimaryButtonText = Resources.Save,
-                CloseButtonText = Resources.Cancel,
-                DefaultButton = ContentDialogButton.Primary,
-                IsPrimaryButtonEnabled = !string.IsNullOrWhiteSpace(folder.Name),
-            };
-            content.NameChanged += name => dialog.IsPrimaryButtonEnabled = !string.IsNullOrWhiteSpace(name);
+            ContentDialog dialog = new ContentDialog()
+                .Title(Resources.EditFolder)
+                .Content(() => content)
+                .PrimaryButtonText(Resources.Save)
+                .CloseButtonText(Resources.Cancel)
+                .DefaultButton(ContentDialogButton.Primary)
+                .PrimaryButtonEnabled(!string.IsNullOrWhiteSpace(folder.Name));
+            content.NameChanged += name => _ = dialog.PrimaryButtonEnabled(!string.IsNullOrWhiteSpace(name));
             dialog.PrimaryButtonClick += args =>
             {
                 if (string.IsNullOrWhiteSpace(content.FolderName))
@@ -154,27 +148,23 @@ public sealed class FolderDialogs
 
         if (_store.Folders.Count <= 1)
         {
-            var notice = new ContentDialog
-            {
-                Title = Resources.DeleteFolder,
-                Content = () => Text(Resources.LastFolderError, TimerVisuals.TextFormats.DialogBody),
-                CloseButtonText = Resources.Done,
-                DefaultButton = ContentDialogButton.Close,
-            };
+            ContentDialog notice = new ContentDialog()
+                .Title(Resources.DeleteFolder)
+                .Content(() => Text(Resources.LastFolderError, TimerVisuals.TextFormats.DialogBody))
+                .CloseButtonText(Resources.Done)
+                .DefaultButton(ContentDialogButton.Close);
             await notice.ShowAsync(_session.Window).ConfigureAwait(true);
             return;
         }
 
         try
         {
-            var dialog = new ContentDialog
-            {
-                Title = Resources.DeleteFolderTitle,
-                Content = () => Text(Resources.DeleteFolderMessage, TimerVisuals.TextFormats.DialogBody),
-                PrimaryButtonText = Resources.Delete,
-                CloseButtonText = Resources.Cancel,
-                DefaultButton = ContentDialogButton.Close,
-            };
+            ContentDialog dialog = new ContentDialog()
+                .Title(Resources.DeleteFolderTitle)
+                .Content(() => Text(Resources.DeleteFolderMessage, TimerVisuals.TextFormats.DialogBody))
+                .PrimaryButtonText(Resources.Delete)
+                .CloseButtonText(Resources.Cancel)
+                .DefaultButton(ContentDialogButton.Close);
 
             if (await dialog.ShowAsync(_session.Window).ConfigureAwait(true) == ContentDialogResult.Primary)
             {

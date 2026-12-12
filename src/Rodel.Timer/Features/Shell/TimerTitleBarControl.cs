@@ -50,19 +50,15 @@ public sealed partial class TimerTitleBarControl : Control
 
         _foldersFlyout = new Flyout(close =>
             createFoldersPane(close).Automation(FoldersContentAutomation))
-        {
-            Placement = PopupPlacement.BottomEdgeAlignedLeft,
-            ShouldConstrainToRootBounds = true,
-        }
+            .Placement(PopupPlacement.BottomEdgeAlignedLeft)
+            .ConstrainToRootBounds(true)
             .Style(AnchoredSurfaceStyle)
             .Automation(FoldersFlyoutAutomation);
 
         _historyFlyout = new Flyout(_ =>
             createHistoryPane().Automation(HistoryContentAutomation))
-        {
-            Placement = PopupPlacement.BottomEdgeAlignedLeft,
-            ShouldConstrainToRootBounds = true,
-        }
+            .Placement(PopupPlacement.BottomEdgeAlignedLeft)
+            .ConstrainToRootBounds(true)
             .Style(AnchoredSurfaceStyle)
             .Automation(HistoryFlyoutAutomation);
     }

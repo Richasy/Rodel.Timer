@@ -62,13 +62,11 @@ internal static class StartupNotices
             Environment.NewLine,
             new[] { header }.Concat(warnings.Select(static warning => "\u2022 " + warning)));
 
-        var dialog = new ContentDialog
-        {
-            Title = Resources.MigrationWarningsTitle,
-            Content = () => Text(body, TimerVisuals.TextFormats.DialogBody),
-            CloseButtonText = Resources.Done,
-            DefaultButton = ContentDialogButton.Close,
-        };
+        ContentDialog dialog = new ContentDialog()
+            .Title(Resources.MigrationWarningsTitle)
+            .Content(() => Text(body, TimerVisuals.TextFormats.DialogBody))
+            .CloseButtonText(Resources.Done)
+            .DefaultButton(ContentDialogButton.Close);
         await dialog.ShowAsync(window).ConfigureAwait(true);
     }
 
@@ -83,13 +81,11 @@ internal static class StartupNotices
         switch (action)
         {
             case WhatsNewAction.Show:
-                var dialog = new ContentDialog
-                {
-                    Title = Resources.WhatsNewTitle,
-                    Content = () => Text(Resources.WhatsNewBody, TimerVisuals.TextFormats.DialogBody),
-                    CloseButtonText = Resources.Done,
-                    DefaultButton = ContentDialogButton.Close,
-                };
+                ContentDialog dialog = new ContentDialog()
+                    .Title(Resources.WhatsNewTitle)
+                    .Content(() => Text(Resources.WhatsNewBody, TimerVisuals.TextFormats.DialogBody))
+                    .CloseButtonText(Resources.Done)
+                    .DefaultButton(ContentDialogButton.Close);
                 await dialog.ShowAsync(window).ConfigureAwait(true);
                 store.UpdateLastSeenVersion(CurrentVersion);
                 break;

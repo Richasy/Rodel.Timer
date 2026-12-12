@@ -45,6 +45,7 @@ public readonly partial record struct SidePanelCardView(
     public Ui Body => Overlay([
         Transform(
             Opacity(
+                IsShown ? 1f : 0f,
                 Border(Content)
                     .Background(Brush.CreateAcrylic(AcrylicMaterial.Default(Appearance.IsDark)))
                     .BorderBrush(Brush.CreateSolid(Appearance.Colors.SurfaceStrokeColorFlyout))
@@ -53,7 +54,6 @@ public readonly partial record struct SidePanelCardView(
                     .Shadow(SidePanelCard.Shadow(Appearance.IsDark))
                     .Width(Layout.Width)
                     .Height(Layout.Height))
-                .Opacity(IsShown ? 1f : 0f)
                 .OpacityTransition(OpacityTransition.Fast))
             .Translation(new Point(IsShown ? 0f : Layout.SlideOffset, 0f))
             .TransformTransition(SidePanelCard.SlideTransition)

@@ -112,7 +112,7 @@ public sealed partial class HistoryPane : Control
     }
 
     /// <inheritdoc/>
-    public override void ReconcileFrom(Control source)
+    protected override void ReconcileFrom(Control source)
     {
     }
 

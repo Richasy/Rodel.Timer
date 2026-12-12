@@ -96,7 +96,7 @@ public sealed partial class FolderPane : Control
     }
 
     /// <inheritdoc/>
-    public override void ReconcileFrom(Control source)
+    protected override void ReconcileFrom(Control source)
     {
     }
 
